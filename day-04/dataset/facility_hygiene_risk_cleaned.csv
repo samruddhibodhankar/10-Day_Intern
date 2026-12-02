@@ -1,0 +1,1001 @@
+inspection_id,facility_id,facility_name,facility_type,location,ward,cleanliness_score,odor_score,waste_level,water_availability,footfall,complaints,hours_since_cleaning,inspection_date,hygiene_risk
+INSP-0001,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,4.7,6.4,Medium,No,509.0,7,4.9,13-05-2026,High Risk
+INSP-0002,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,8.7,6.2,Medium,Yes,234.0,9,6.6,24-02-2026,Low Risk
+INSP-0003,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,5.9,8.6,Medium,Yes,833.0,8,2.4,02-03-2026,High Risk
+INSP-0004,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,7.9,6.7,Low,Yes,1013.0,8,3.9,05-07-2026,Low Risk
+INSP-0005,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,7.9,7.2,Low,Yes,194.0,5,5.4,05-08-2026,Low Risk
+INSP-0006,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,6.1,6.2,Low,Yes,561.0,6,4.0,02-04-2026,Low Risk
+INSP-0007,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,7.5,7.0,Low,Yes,199.0,3,0.7,23-01-2026,Low Risk
+INSP-0008,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,5.7,7.2,Medium,Yes,933.0,13,12.4,21-03-2026,High Risk
+INSP-0009,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,7.2,6.5,Low,Yes,425.0,2,4.2,20-07-2026,High Risk
+INSP-0010,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,8.6,4.7,Low,Yes,555.0,4,5.5,20-06-2026,Low Risk
+INSP-0011,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,6.4,5.9,Low,Yes,414.0,6,15.4,19-04-2026,High Risk
+INSP-0012,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,5.8,8.5,High,Yes,786.0,3,7.2,23-05-2026,High Risk
+INSP-0013,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,6.0,6.8,Medium,Yes,1093.0,6,3.7,05-05-2026,High Risk
+INSP-0014,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,8.1,7.3,Low,Yes,288.0,8,19.1,31-05-2026,High Risk
+INSP-0015,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,6.9,6.7,Low,Yes,305.0,6,4.2,20-05-2026,Low Risk
+INSP-0016,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,7.0,6.5,Low,Yes,222.0,2,2.0,26-04-2026,Low Risk
+INSP-0017,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,7.3,6.6,High,Yes,312.0,6,2.9,05-07-2026,High Risk
+INSP-0018,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,6.3,5.9,Medium,Yes,692.0,7,11.3,16-03-2026,High Risk
+INSP-0019,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,9.1,6.8,Medium,Yes,5000.0,4,3.7,05-06-2026,Low Risk
+INSP-0020,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,6.3,8.2,Medium,Yes,671.0,7,4.5,24-03-2026,High Risk
+INSP-0021,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,5.7,6.3,High,Yes,275.0,7,8.2,05-08-2026,High Risk
+INSP-0022,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,6.6,6.6,Medium,Yes,636.0,4,4.4,01-05-2026,Low Risk
+INSP-0023,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,7.2,8.3,Low,Yes,886.0,6,3.0,16-08-2026,Low Risk
+INSP-0024,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,8.0,7.6,Medium,Yes,827.0,6,2.8,05-09-2026,Low Risk
+INSP-0025,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,6.4,7.6,Medium,Yes,485.0,4,0.7,22-01-2026,Low Risk
+INSP-0026,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,6.4,7.6,Medium,Yes,959.0,5,6.5,10-02-2026,High Risk
+INSP-0027,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,7.5,7.9,Medium,Yes,359.0,3,2.0,17-02-2026,High Risk
+INSP-0028,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,8.2,7.2,Medium,Yes,198.0,5,10.0,17-05-2026,High Risk
+INSP-0029,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,5.8,6.7,High,Yes,357.0,8,3.0,01-03-2026,High Risk
+INSP-0030,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,10.0,5.6,Medium,Yes,168.0,3,4.2,21-04-2026,Low Risk
+INSP-0031,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,7.4,5.8,Medium,Yes,426.0,6,9.4,19-08-2026,High Risk
+INSP-0032,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,7.4,7.7,Medium,Yes,462.0,2,5.3,14-03-2026,High Risk
+INSP-0033,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,9.8,7.3,High,Yes,256.0,1,5.9,14-04-2026,Low Risk
+INSP-0034,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,7.9,5.8,Medium,Yes,292.0,9,3.5,08-02-2026,Low Risk
+INSP-0035,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,6.5,7.7,Medium,Yes,473.0,4,7.1,08-08-2026,High Risk
+INSP-0036,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,5.9,7.8,Medium,No,510.0,3,1.8,12-07-2026,High Risk
+INSP-0037,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,8.0,7.2,Medium,Yes,255.0,5,5.0,19-06-2026,Low Risk
+INSP-0038,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,8.0,5.8,Medium,Yes,926.0,1,5.4,19-09-2026,Low Risk
+INSP-0039,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,7.9,8.7,Medium,Yes,363.0,4,1.1,12-04-2026,Low Risk
+INSP-0040,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,7.3,8.8,Medium,Yes,356.0,7,9.6,08-03-2026,High Risk
+INSP-0041,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,9.7,4.5,Low,Yes,301.0,1,3.7,29-06-2026,Low Risk
+INSP-0042,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,8.6,7.1,Medium,No,361.0,2,11.0,20-01-2026,High Risk
+INSP-0043,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,7.7,9.1,High,Yes,422.0,4,4.6,30-08-2026,Low Risk
+INSP-0044,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,6.1,7.4,Medium,Yes,1027.0,6,3.5,17-03-2026,High Risk
+INSP-0045,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,6.1,7.7,Medium,Yes,271.0,6,4.4,03-01-2026,High Risk
+INSP-0046,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,8.6,5.5,Low,No,969.0,8,14.0,16-04-2026,High Risk
+INSP-0047,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,8.1,7.0,Medium,Yes,289.0,2,8.1,17-08-2026,Low Risk
+INSP-0048,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,6.5,6.4,Medium,Yes,480.0,9,17.1,11-03-2026,High Risk
+INSP-0049,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,8.0,7.9,Low,Yes,526.0,4,7.7,31-05-2026,Low Risk
+INSP-0050,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,8.5,7.1,Medium,Yes,315.0,6,6.3,29-06-2026,Low Risk
+INSP-0051,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,6.9,5.7,Low,Yes,638.0,7,17.5,17-05-2026,High Risk
+INSP-0052,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,7.8,8.3,Medium,Yes,702.0,6,14.2,20-03-2026,High Risk
+INSP-0053,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,6.8,6.4,High,Yes,818.0,5,1.6,24-03-2026,Low Risk
+INSP-0054,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,9.9,7.1,Low,Yes,566.0,6,9.7,15-04-2026,Low Risk
+INSP-0055,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,7.4,5.4,Low,Yes,707.0,3,1.4,24-04-2026,Low Risk
+INSP-0056,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,8.0,6.8,Medium,Yes,210.0,6,3.1,06-09-2026,Low Risk
+INSP-0057,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,8.2,8.6,Medium,Yes,291.0,4,8.2,18-01-2026,High Risk
+INSP-0058,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,7.5,7.0,Low,Yes,518.0,8,8.6,02-06-2026,Low Risk
+INSP-0059,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,7.7,6.9,Medium,Yes,462.0,6,2.5,03-02-2026,Low Risk
+INSP-0060,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,6.9,7.3,Medium,Yes,739.0,10,7.4,27-04-2026,High Risk
+INSP-0061,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,7.3,6.8,Medium,Yes,413.0,10,7.0,19-02-2026,Low Risk
+INSP-0062,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,7.9,6.8,Medium,Yes,273.0,6,10.9,12-07-2026,Low Risk
+INSP-0063,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,6.8,8.1,Medium,Yes,897.0,4,8.3,26-06-2026,High Risk
+INSP-0064,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,7.9,7.1,Medium,No,629.0,5,7.6,05-06-2026,High Risk
+INSP-0065,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,7.4,7.1,Medium,Yes,516.0,3,7.7,01-08-2026,Low Risk
+INSP-0066,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,7.0,9.7,Medium,No,623.0,8,6.3,12-07-2026,High Risk
+INSP-0067,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,8.9,7.8,Low,Yes,706.0,5,3.8,06-05-2026,Low Risk
+INSP-0068,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,7.2,6.7,Low,Yes,778.0,5,7.6,06-06-2026,Low Risk
+INSP-0069,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,7.3,8.1,Medium,Yes,576.0,13,4.6,19-02-2026,High Risk
+INSP-0070,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,7.7,6.1,Low,No,297.0,0,4.6,22-02-2026,Low Risk
+INSP-0071,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,7.6,7.0,Low,Yes,972.0,10,22.8,10-01-2026,High Risk
+INSP-0072,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,9.6,4.1,Medium,Yes,303.0,4,4.4,06-04-2026,Low Risk
+INSP-0073,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,6.0,7.1,Medium,Yes,802.0,11,10.0,02-07-2026,High Risk
+INSP-0074,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,7.7,6.5,Medium,Yes,627.0,3,15.4,03-03-2026,High Risk
+INSP-0075,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,9.1,4.3,Low,Yes,452.0,5,4.5,12-03-2026,Low Risk
+INSP-0076,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,7.2,5.9,Medium,Yes,469.0,3,5.3,25-03-2026,Low Risk
+INSP-0077,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,6.6,8.0,Medium,Yes,213.0,6,5.0,27-01-2026,High Risk
+INSP-0078,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,6.8,9.2,Medium,Yes,958.0,7,2.9,17-02-2026,Low Risk
+INSP-0079,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,8.0,5.0,Medium,Yes,493.0,4,7.0,27-01-2026,Low Risk
+INSP-0080,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,10.0,9.3,Low,Yes,207.0,3,13.1,02-02-2026,Low Risk
+INSP-0081,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,7.0,7.8,Medium,Yes,431.0,3,3.9,11-09-2026,High Risk
+INSP-0082,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,6.8,5.2,Medium,Yes,517.0,9,6.5,28-08-2026,Low Risk
+INSP-0083,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,5.8,7.2,Low,Yes,825.0,6,3.7,06-09-2026,High Risk
+INSP-0084,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,6.5,5.5,Low,Yes,808.0,5,5.0,09-07-2026,Low Risk
+INSP-0085,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,7.2,7.0,Medium,Yes,603.0,12,8.3,24-03-2026,Low Risk
+INSP-0086,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,9.9,6.0,Medium,Yes,209.0,3,1.4,20-09-2026,Low Risk
+INSP-0087,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,6.5,9.0,High,Yes,445.0,6,3.6,21-01-2026,High Risk
+INSP-0088,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,5.3,7.1,High,Yes,516.0,7,11.6,05-03-2026,High Risk
+INSP-0089,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,6.7,6.4,Medium,Yes,836.0,5,1.3,18-02-2026,Low Risk
+INSP-0090,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,7.3,6.0,Low,Yes,415.0,3,9.7,30-06-2026,Low Risk
+INSP-0091,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,9.0,8.9,Low,No,264.0,5,12.3,09-02-2026,Low Risk
+INSP-0092,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,7.6,6.8,Medium,Yes,781.0,10,2.5,24-07-2026,Low Risk
+INSP-0093,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,8.0,6.5,Low,Yes,940.0,3,4.6,08-09-2026,Low Risk
+INSP-0094,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,7.8,7.3,Medium,Yes,286.0,7,4.7,18-02-2026,High Risk
+INSP-0095,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,7.8,5.1,Medium,Yes,494.0,3,7.8,12-05-2026,High Risk
+INSP-0096,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,6.1,7.7,Medium,Yes,418.0,4,11.5,10-04-2026,High Risk
+INSP-0097,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,6.2,8.9,Medium,Yes,872.0,1,6.6,04-09-2026,High Risk
+INSP-0098,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,7.5,6.8,Low,Yes,882.0,8,6.4,11-05-2026,Low Risk
+INSP-0099,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,7.0,5.4,High,Yes,611.0,6,15.8,06-02-2026,High Risk
+INSP-0100,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,8.0,7.2,Low,Yes,410.0,9,7.0,18-08-2026,Low Risk
+INSP-0101,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,5.2,7.8,Medium,Yes,785.0,6,3.8,13-06-2026,High Risk
+INSP-0102,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,6.3,7.2,Medium,No,516.0,11,7.8,05-02-2026,High Risk
+INSP-0103,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,7.7,8.6,Medium,No,495.0,10,11.1,04-04-2026,High Risk
+INSP-0104,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,5.3,7.4,Medium,Yes,702.0,3,4.1,05-03-2026,High Risk
+INSP-0105,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,7.1,7.0,Medium,Yes,405.0,7,5.4,18-05-2026,Low Risk
+INSP-0106,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,8.6,7.6,Medium,Yes,327.0,9,2.7,26-08-2026,Low Risk
+INSP-0107,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,9.2,6.4,Medium,Yes,203.0,6,17.2,31-07-2026,High Risk
+INSP-0108,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,7.9,6.6,Medium,Yes,717.0,7,1.0,19-01-2026,Low Risk
+INSP-0109,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,6.6,8.7,Medium,Yes,863.0,4,6.0,28-05-2026,Low Risk
+INSP-0110,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,7.1,7.4,Medium,Yes,388.0,7,8.3,02-02-2026,High Risk
+INSP-0111,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,7.4,6.7,Low,Yes,237.0,2,1.5,08-04-2026,Low Risk
+INSP-0112,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,7.7,7.0,Medium,Yes,516.0,6,12.0,04-03-2026,High Risk
+INSP-0113,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,7.3,7.4,Low,Yes,175.0,8,14.8,26-04-2026,High Risk
+INSP-0114,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,8.5,5.9,High,Yes,548.0,5,3.6,02-08-2026,Low Risk
+INSP-0115,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,7.2,8.1,Medium,Yes,208.0,8,6.9,14-03-2026,High Risk
+INSP-0116,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,7.3,7.7,Medium,Yes,306.0,4,2.8,29-08-2026,Low Risk
+INSP-0117,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,8.4,7.8,Medium,Yes,226.0,6,4.3,29-06-2026,Low Risk
+INSP-0118,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,8.7,6.5,Medium,Yes,244.0,2,3.5,11-08-2026,Low Risk
+INSP-0119,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,5.4,6.6,Medium,Yes,376.0,9,3.6,21-01-2026,High Risk
+INSP-0120,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,7.0,7.9,High,No,637.0,12,2.6,23-05-2026,High Risk
+INSP-0121,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,7.2,7.3,Medium,Yes,768.0,6,3.2,17-03-2026,Low Risk
+INSP-0122,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,8.7,6.3,High,Yes,332.0,7,4.4,14-09-2026,Low Risk
+INSP-0123,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,8.1,6.8,Medium,Yes,830.0,9,5.0,20-02-2026,Low Risk
+INSP-0124,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,6.8,5.5,High,No,694.0,12,8.8,24-06-2026,High Risk
+INSP-0125,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,7.3,8.8,Medium,Yes,579.0,7,2.7,13-06-2026,High Risk
+INSP-0126,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,6.9,6.0,High,Yes,517.0,8,5.0,05-05-2026,High Risk
+INSP-0127,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,4.9,8.5,Low,Yes,905.0,5,3.3,15-07-2026,High Risk
+INSP-0128,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,8.2,5.6,Medium,Yes,505.0,7,10.7,23-02-2026,Low Risk
+INSP-0129,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,7.1,6.5,Medium,Yes,331.0,7,0.8,13-04-2026,Low Risk
+INSP-0130,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,5.8,7.5,High,Yes,530.0,9,13.6,15-07-2026,High Risk
+INSP-0131,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,6.3,6.6,Low,Yes,1008.0,12,15.9,12-05-2026,High Risk
+INSP-0132,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,7.0,7.8,High,Yes,634.0,7,4.9,19-02-2026,High Risk
+INSP-0133,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,3.5,6.4,Medium,Yes,544.0,8,3.5,11-07-2026,High Risk
+INSP-0134,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,8.0,6.1,Low,Yes,248.0,7,22.8,19-02-2026,High Risk
+INSP-0135,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,5.8,7.2,Medium,Yes,462.0,5,4.9,06-06-2026,High Risk
+INSP-0136,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,6.7,8.0,Medium,Yes,661.0,4,1.1,27-01-2026,Low Risk
+INSP-0137,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,8.4,6.7,Medium,Yes,808.0,5,2.4,22-09-2026,Low Risk
+INSP-0138,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,5.9,6.2,Medium,Yes,718.0,7,8.0,15-03-2026,High Risk
+INSP-0139,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,8.7,6.8,Medium,Yes,333.0,4,6.2,28-01-2026,High Risk
+INSP-0140,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,6.5,7.2,Medium,Yes,891.0,2,4.2,13-01-2026,Low Risk
+INSP-0141,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,7.3,6.3,High,Yes,811.0,10,12.4,09-05-2026,High Risk
+INSP-0142,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,7.0,8.9,Medium,Yes,1061.0,5,7.3,08-04-2026,High Risk
+INSP-0143,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,6.6,8.5,Low,Yes,825.0,6,9.9,06-07-2026,High Risk
+INSP-0144,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,8.6,7.5,Medium,Yes,597.0,4,8.6,12-04-2026,Low Risk
+INSP-0145,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,8.0,6.9,Medium,Yes,428.0,8,9.6,11-03-2026,High Risk
+INSP-0146,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,5.8,7.1,Medium,Yes,459.0,10,11.5,17-01-2026,High Risk
+INSP-0147,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,7.0,7.6,Medium,Yes,272.0,10,15.4,31-05-2026,High Risk
+INSP-0148,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,8.5,7.1,Low,Yes,451.0,8,8.8,06-08-2026,Low Risk
+INSP-0149,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,5.8,6.7,Medium,Yes,872.0,3,1.6,14-04-2026,High Risk
+INSP-0150,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,8.6,7.1,Medium,Yes,256.0,7,5.4,07-03-2026,Low Risk
+INSP-0151,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,7.5,5.3,High,Yes,258.0,7,9.3,25-01-2026,Low Risk
+INSP-0152,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,7.1,6.2,Medium,Yes,1110.0,6,3.7,06-07-2026,High Risk
+INSP-0153,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,7.3,6.1,Medium,Yes,232.0,4,4.4,14-09-2026,Low Risk
+INSP-0154,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,7.9,6.9,Medium,Yes,286.0,9,5.4,24-02-2026,Low Risk
+INSP-0155,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,7.8,9.1,Medium,Yes,371.0,10,8.8,07-09-2026,High Risk
+INSP-0156,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,6.5,6.4,High,Yes,899.0,7,4.5,30-08-2026,Low Risk
+INSP-0157,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,6.7,6.9,Medium,Yes,701.0,4,3.3,30-05-2026,Low Risk
+INSP-0158,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,6.0,7.0,High,Yes,464.0,9,11.2,04-02-2026,High Risk
+INSP-0159,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,8.9,6.7,Medium,Yes,314.0,5,8.5,23-05-2026,Low Risk
+INSP-0160,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,7.5,8.0,Low,Yes,216.0,1,3.1,23-01-2026,Low Risk
+INSP-0161,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,6.7,7.1,Low,Yes,511.0,6,2.9,06-05-2026,Low Risk
+INSP-0162,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,6.9,6.8,Medium,Yes,695.0,3,3.2,21-08-2026,High Risk
+INSP-0163,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,6.0,6.3,Low,Yes,541.0,7,10.4,21-06-2026,High Risk
+INSP-0164,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,6.7,4.7,Medium,Yes,240.0,2,1.8,19-05-2026,Low Risk
+INSP-0165,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,6.9,6.8,Medium,No,592.0,6,4.0,18-03-2026,Low Risk
+INSP-0166,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,7.4,9.1,Medium,Yes,799.0,5,3.8,03-02-2026,Low Risk
+INSP-0167,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,6.2,4.8,Medium,Yes,326.0,8,2.4,27-02-2026,Low Risk
+INSP-0168,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,8.5,6.9,Medium,Yes,312.0,6,6.9,07-08-2026,Low Risk
+INSP-0169,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,6.8,8.2,Medium,Yes,812.0,6,3.0,05-06-2026,High Risk
+INSP-0170,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,4.8,6.8,Medium,Yes,821.0,11,17.8,21-02-2026,High Risk
+INSP-0171,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,7.6,8.1,Medium,Yes,374.0,11,2.6,09-06-2026,Low Risk
+INSP-0172,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,6.1,8.9,High,Yes,656.0,4,1.5,22-07-2026,High Risk
+INSP-0173,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,8.2,6.2,Medium,Yes,184.0,6,9.2,20-02-2026,High Risk
+INSP-0174,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,5.6,6.5,Medium,Yes,709.0,11,14.8,09-09-2026,High Risk
+INSP-0175,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,6.2,8.2,High,No,554.0,8,3.1,25-02-2026,High Risk
+INSP-0176,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,8.1,6.1,Medium,Yes,704.0,3,4.3,18-09-2026,Low Risk
+INSP-0177,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,7.5,4.9,Medium,No,690.0,5,4.6,05-05-2026,Low Risk
+INSP-0178,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,6.5,5.4,Medium,Yes,434.0,6,4.7,04-01-2026,Low Risk
+INSP-0179,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,7.3,7.1,Medium,Yes,237.0,6,0.8,31-07-2026,Low Risk
+INSP-0180,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,6.7,5.7,High,Yes,581.0,5,10.3,12-08-2026,High Risk
+INSP-0181,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,8.0,6.4,Medium,Yes,477.0,6,4.3,28-08-2026,Low Risk
+INSP-0182,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,7.9,5.0,Medium,No,268.0,5,2.7,08-03-2026,Low Risk
+INSP-0183,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,6.6,7.4,Low,Yes,493.0,5,6.7,23-07-2026,Low Risk
+INSP-0184,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,7.8,6.2,Low,Yes,451.0,7,6.0,19-06-2026,Low Risk
+INSP-0185,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,8.8,7.3,Low,No,220.0,5,12.3,15-03-2026,High Risk
+INSP-0186,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,7.7,7.3,High,Yes,814.0,5,7.1,02-02-2026,High Risk
+INSP-0187,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,6.9,5.1,Low,Yes,238.0,4,9.8,30-01-2026,High Risk
+INSP-0188,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,8.4,6.8,Low,Yes,355.0,5,4.4,08-02-2026,Low Risk
+INSP-0189,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,5.8,7.8,Medium,Yes,294.0,6,2.9,11-08-2026,High Risk
+INSP-0190,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,8.1,6.5,Medium,Yes,184.0,4,11.8,20-02-2026,Low Risk
+INSP-0191,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,7.8,5.9,High,Yes,596.0,5,3.9,29-06-2026,Low Risk
+INSP-0192,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,6.9,5.8,Medium,Yes,630.0,4,12.4,11-01-2026,High Risk
+INSP-0193,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,8.6,7.2,Medium,Yes,168.0,4,5.9,14-07-2026,Low Risk
+INSP-0194,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,7.7,5.8,Medium,Yes,252.0,4,6.2,31-08-2026,Low Risk
+INSP-0195,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,7.5,7.7,Low,Yes,869.0,100,6.4,31-01-2026,High Risk
+INSP-0196,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,7.1,6.2,Medium,Yes,608.0,8,5.2,08-07-2026,High Risk
+INSP-0197,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,10.0,6.6,Medium,Yes,169.0,4,1.4,24-09-2026,Low Risk
+INSP-0198,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,7.1,8.0,Low,Yes,317.0,2,1.5,03-05-2026,Low Risk
+INSP-0199,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,6.9,6.4,Medium,Yes,796.0,8,3.3,29-03-2026,High Risk
+INSP-0200,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,8.7,5.8,Medium,Yes,371.0,9,4.4,29-08-2026,Low Risk
+INSP-0201,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,7.4,6.7,Medium,Yes,583.0,7,8.2,07-02-2026,High Risk
+INSP-0202,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,7.3,7.0,High,Yes,993.0,6,7.0,04-05-2026,High Risk
+INSP-0203,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,7.3,5.1,Medium,Yes,440.0,5,1.7,05-03-2026,Low Risk
+INSP-0204,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,6.0,6.3,Medium,Yes,870.0,12,1.5,24-05-2026,Low Risk
+INSP-0205,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,8.8,6.4,Medium,No,292.0,5,3.2,24-01-2026,Low Risk
+INSP-0206,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,7.0,7.5,Medium,Yes,425.0,7,15.4,11-04-2026,High Risk
+INSP-0207,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,7.6,7.4,Medium,Yes,366.0,4,2.3,23-02-2026,Low Risk
+INSP-0208,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,6.5,7.2,High,Yes,472.0,12,6.6,11-07-2026,High Risk
+INSP-0209,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,7.8,10.0,Low,Yes,589.0,2,1.2,06-07-2026,High Risk
+INSP-0210,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,7.5,4.6,Medium,Yes,985.0,3,2.8,11-08-2026,Low Risk
+INSP-0211,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,6.9,8.6,High,Yes,875.0,7,8.9,28-08-2026,High Risk
+INSP-0212,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,6.8,7.8,Medium,Yes,672.0,5,5.8,04-05-2026,High Risk
+INSP-0213,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,6.8,6.6,Medium,Yes,610.0,5,10.2,17-03-2026,High Risk
+INSP-0214,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,6.6,5.0,Low,Yes,252.0,6,4.8,31-05-2026,Low Risk
+INSP-0215,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,5.9,8.2,High,Yes,865.0,14,5.0,25-07-2026,High Risk
+INSP-0216,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,8.4,6.6,Medium,Yes,607.0,7,2.4,06-05-2026,Low Risk
+INSP-0217,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,9.4,6.5,Medium,Yes,390.0,3,6.0,30-08-2026,Low Risk
+INSP-0218,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,5.8,6.6,Medium,Yes,637.0,12,5.5,21-01-2026,High Risk
+INSP-0219,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,8.8,4.6,Medium,Yes,279.0,6,2.9,05-01-2026,Low Risk
+INSP-0220,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,7.9,5.9,Low,Yes,665.0,5,5.0,29-04-2026,Low Risk
+INSP-0221,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,6.9,6.8,Medium,Yes,878.0,9,3.2,22-04-2026,Low Risk
+INSP-0222,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,6.4,5.8,Medium,No,588.0,5,4.0,25-04-2026,High Risk
+INSP-0223,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,5.3,6.5,High,Yes,637.0,7,0.9,01-03-2026,High Risk
+INSP-0224,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,7.1,7.5,Medium,Yes,484.0,5,15.0,23-01-2026,High Risk
+INSP-0225,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,7.2,7.1,Medium,Yes,742.0,7,5.0,31-05-2026,Low Risk
+INSP-0226,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,7.3,7.4,High,Yes,705.0,10,14.6,18-05-2026,High Risk
+INSP-0227,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,8.4,6.9,Low,Yes,132.0,3,4.7,18-05-2026,Low Risk
+INSP-0228,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,7.8,6.2,Medium,Yes,310.0,6,5.0,16-01-2026,High Risk
+INSP-0229,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,7.7,8.0,Medium,Yes,728.0,9,7.5,09-06-2026,Low Risk
+INSP-0230,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,6.8,6.5,High,Yes,926.0,8,12.9,30-08-2026,High Risk
+INSP-0231,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,8.4,7.3,Medium,Yes,277.0,4,12.6,18-07-2026,High Risk
+INSP-0232,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,9.5,6.1,Medium,Yes,566.0,5,3.9,13-05-2026,Low Risk
+INSP-0233,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,8.0,7.5,High,Yes,440.0,11,3.3,28-08-2026,Low Risk
+INSP-0234,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,7.0,8.9,Low,Yes,278.0,3,12.4,06-07-2026,High Risk
+INSP-0235,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,5.8,7.5,Medium,Yes,540.0,7,9.7,05-08-2026,High Risk
+INSP-0236,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,7.4,8.7,Medium,Yes,630.0,6,3.6,24-06-2026,High Risk
+INSP-0237,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,6.7,4.7,High,Yes,591.0,5,3.2,13-01-2026,Low Risk
+INSP-0238,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,8.2,5.2,Low,Yes,764.0,1,8.8,10-02-2026,Low Risk
+INSP-0239,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,5.5,8.0,Medium,Yes,866.0,7,2.5,12-01-2026,High Risk
+INSP-0240,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,6.3,8.5,High,Yes,453.0,10,4.1,11-09-2026,High Risk
+INSP-0241,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,8.8,6.5,Low,Yes,277.0,2,9.2,22-04-2026,Low Risk
+INSP-0242,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,7.9,6.9,Medium,Yes,171.0,1,5.2,09-01-2026,High Risk
+INSP-0243,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,6.0,7.5,Medium,Yes,916.0,7,7.2,28-05-2026,High Risk
+INSP-0244,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,7.7,6.8,Medium,Yes,816.0,8,4.6,21-02-2026,Low Risk
+INSP-0245,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,6.2,7.1,Medium,Yes,858.0,3,3.2,23-05-2026,High Risk
+INSP-0246,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,8.1,5.4,Medium,Yes,328.0,5,9.1,11-06-2026,Low Risk
+INSP-0247,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,7.3,7.4,Medium,Yes,286.0,7,9.3,16-06-2026,Low Risk
+INSP-0248,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,6.4,9.7,Medium,Yes,361.0,7,11.8,17-03-2026,High Risk
+INSP-0249,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,9.0,7.7,Low,Yes,508.0,10,2.7,17-02-2026,Low Risk
+INSP-0250,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,5.6,5.8,Medium,No,460.0,9,12.1,12-09-2026,High Risk
+INSP-0251,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,8.5,6.8,Low,No,600.0,6,3.1,23-04-2026,Low Risk
+INSP-0252,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,7.3,7.6,Medium,Yes,614.0,4,1.6,24-06-2026,Low Risk
+INSP-0253,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,8.7,5.7,Medium,Yes,205.0,7,0.8,21-05-2026,Low Risk
+INSP-0254,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,8.6,7.7,Low,Yes,156.0,4,6.1,08-03-2026,Low Risk
+INSP-0255,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,9.1,7.2,Medium,Yes,138.0,5,11.4,19-02-2026,Low Risk
+INSP-0256,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,7.7,7.0,Low,No,554.0,9,9.2,04-02-2026,Low Risk
+INSP-0257,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,9.0,7.4,Medium,Yes,585.0,10,17.6,22-04-2026,High Risk
+INSP-0258,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,5.3,6.4,Low,Yes,704.0,6,7.2,25-01-2026,High Risk
+INSP-0259,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,7.7,5.5,High,Yes,803.0,4,17.0,23-04-2026,High Risk
+INSP-0260,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,7.2,8.7,Medium,Yes,677.0,8,12.0,24-02-2026,High Risk
+INSP-0261,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,6.8,8.8,High,Yes,571.0,8,12.6,18-07-2026,High Risk
+INSP-0262,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,8.1,7.6,Medium,Yes,667.0,11,8.2,07-03-2026,High Risk
+INSP-0263,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,6.4,6.3,Medium,Yes,493.0,5,1.8,10-01-2026,Low Risk
+INSP-0264,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,10.0,6.8,Low,Yes,186.0,0,7.1,12-05-2026,Low Risk
+INSP-0265,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,8.2,6.0,Medium,No,280.0,5,4.2,17-06-2026,Low Risk
+INSP-0266,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,6.3,8.9,Low,No,512.0,9,4.7,12-01-2026,High Risk
+INSP-0267,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,9.3,6.5,Medium,Yes,311.0,6,13.1,10-09-2026,Low Risk
+INSP-0268,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,7.3,5.8,Medium,Yes,344.0,6,10.2,16-01-2026,Low Risk
+INSP-0269,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,7.3,5.2,Medium,Yes,504.0,6,8.1,14-04-2026,Low Risk
+INSP-0270,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,9.2,4.8,Medium,Yes,199.0,5,10.0,16-05-2026,Low Risk
+INSP-0271,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,5.3,5.7,High,Yes,5000.0,7,6.7,25-05-2026,High Risk
+INSP-0272,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,7.6,7.2,Low,Yes,542.0,6,5.5,11-09-2026,High Risk
+INSP-0273,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,8.1,8.5,Low,Yes,519.0,5,4.6,02-07-2026,Low Risk
+INSP-0274,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,7.4,6.3,Medium,Yes,191.0,7,5.0,13-03-2026,Low Risk
+INSP-0275,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,5.6,7.7,Medium,Yes,577.0,6,0.5,08-09-2026,High Risk
+INSP-0276,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,7.6,5.7,Medium,Yes,891.0,6,6.1,01-07-2026,Low Risk
+INSP-0277,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,8.2,6.2,High,Yes,774.0,8,3.6,20-04-2026,Low Risk
+INSP-0278,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,8.9,6.9,Low,Yes,459.0,0,3.3,08-09-2026,Low Risk
+INSP-0279,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,5.7,7.5,High,Yes,951.0,5,1.4,08-01-2026,Low Risk
+INSP-0280,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,7.5,6.2,Medium,Yes,777.0,4,7.7,27-03-2026,High Risk
+INSP-0281,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,8.5,6.5,High,Yes,258.0,7,7.6,04-08-2026,Low Risk
+INSP-0282,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,6.0,7.6,Medium,Yes,735.0,5,14.5,18-07-2026,High Risk
+INSP-0283,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,8.5,6.3,High,No,163.0,3,10.3,27-02-2026,High Risk
+INSP-0284,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,10.0,6.7,Medium,Yes,244.0,6,5.0,27-05-2026,Low Risk
+INSP-0285,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,6.0,7.2,High,Yes,747.0,5,7.1,23-01-2026,High Risk
+INSP-0286,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,7.9,7.0,Medium,Yes,208.0,9,6.0,18-03-2026,Low Risk
+INSP-0287,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,8.4,6.8,Medium,Yes,353.0,4,5.7,12-01-2026,Low Risk
+INSP-0288,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,7.2,7.0,Medium,Yes,490.0,6,6.9,25-03-2026,High Risk
+INSP-0289,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,10.0,7.1,Low,Yes,205.0,0,3.1,16-07-2026,Low Risk
+INSP-0290,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,6.5,7.9,High,Yes,799.0,7,17.5,18-04-2026,High Risk
+INSP-0291,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,6.9,6.5,Medium,Yes,242.0,8,8.1,01-09-2026,Low Risk
+INSP-0292,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,5.6,8.0,High,Yes,609.0,12,7.4,28-04-2026,High Risk
+INSP-0293,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,6.6,7.8,Medium,Yes,730.0,7,2.3,07-02-2026,High Risk
+INSP-0294,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,6.3,6.8,Medium,Yes,752.0,11,17.4,22-03-2026,High Risk
+INSP-0295,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,7.5,6.0,Medium,Yes,633.0,3,0.5,08-07-2026,Low Risk
+INSP-0296,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,7.1,8.5,Medium,Yes,771.0,6,5.0,01-05-2026,High Risk
+INSP-0297,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,5.8,5.3,Medium,Yes,393.0,6,1.2,07-05-2026,High Risk
+INSP-0298,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,7.8,6.6,Medium,Yes,294.0,4,4.1,19-03-2026,High Risk
+INSP-0299,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,5.4,6.8,High,Yes,767.0,9,4.3,10-02-2026,High Risk
+INSP-0300,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,7.1,9.3,High,Yes,321.0,3,1.7,04-02-2026,Low Risk
+INSP-0301,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,6.3,7.7,Medium,Yes,913.0,5,4.0,15-07-2026,High Risk
+INSP-0302,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,6.4,7.3,Medium,No,474.0,11,16.4,27-02-2026,High Risk
+INSP-0303,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,8.5,6.9,Medium,Yes,1098.0,8,3.7,05-02-2026,Low Risk
+INSP-0304,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,8.0,6.6,Medium,Yes,255.0,9,5.7,01-01-2026,Low Risk
+INSP-0305,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,6.5,6.7,High,Yes,533.0,9,10.0,06-03-2026,High Risk
+INSP-0306,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,8.8,5.5,Low,Yes,229.0,0,2.1,11-03-2026,Low Risk
+INSP-0307,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,6.6,6.3,Medium,Yes,387.0,6,1.6,25-02-2026,Low Risk
+INSP-0308,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,10.0,6.6,Low,Yes,237.0,2,9.3,25-07-2026,Low Risk
+INSP-0309,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,7.5,6.7,High,Yes,569.0,8,7.4,05-05-2026,High Risk
+INSP-0310,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,6.3,5.4,Medium,Yes,457.0,5,4.9,24-05-2026,Low Risk
+INSP-0311,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,9.3,6.0,Low,Yes,320.0,5,5.8,05-03-2026,Low Risk
+INSP-0312,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,6.6,7.8,Medium,Yes,724.0,7,5.4,20-09-2026,Low Risk
+INSP-0313,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,6.3,8.5,High,Yes,675.0,10,10.5,24-04-2026,High Risk
+INSP-0314,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,6.6,8.1,Medium,Yes,352.0,9,4.9,30-01-2026,Low Risk
+INSP-0315,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,7.6,4.5,Medium,Yes,526.0,9,9.8,30-08-2026,Low Risk
+INSP-0316,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,7.2,6.3,Low,Yes,274.0,1,7.8,26-01-2026,Low Risk
+INSP-0317,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,7.9,6.1,Medium,No,438.0,9,3.1,25-01-2026,Low Risk
+INSP-0318,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,6.8,6.8,Medium,Yes,440.0,10,4.7,04-04-2026,Low Risk
+INSP-0319,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,8.7,6.2,Low,Yes,835.0,8,8.3,04-07-2026,Low Risk
+INSP-0320,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,6.3,7.6,High,No,344.0,7,0.5,30-08-2026,High Risk
+INSP-0321,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,7.4,4.4,Medium,Yes,734.0,5,6.8,13-03-2026,Low Risk
+INSP-0322,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,8.0,6.7,Medium,Yes,441.0,4,1.2,09-09-2026,Low Risk
+INSP-0323,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,9.3,4.0,High,Yes,179.0,3,5.9,31-03-2026,Low Risk
+INSP-0324,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,5.0,8.3,High,Yes,506.0,6,1.8,26-06-2026,High Risk
+INSP-0325,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,6.8,7.3,Medium,Yes,253.0,3,4.6,17-03-2026,High Risk
+INSP-0326,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,9.1,5.8,Medium,Yes,585.0,4,3.4,27-06-2026,Low Risk
+INSP-0327,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,8.6,6.9,Low,Yes,272.0,6,8.6,07-08-2026,Low Risk
+INSP-0328,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,6.8,5.5,Medium,No,732.0,6,3.6,26-06-2026,High Risk
+INSP-0329,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,7.5,6.6,High,Yes,369.0,5,2.6,03-01-2026,High Risk
+INSP-0330,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,7.5,6.8,Medium,Yes,841.0,8,3.6,21-08-2026,Low Risk
+INSP-0331,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,7.6,6.7,Medium,Yes,190.0,6,9.1,13-09-2026,Low Risk
+INSP-0332,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,7.5,6.9,Medium,Yes,445.0,8,6.1,02-09-2026,Low Risk
+INSP-0333,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,8.4,8.3,Low,Yes,334.0,3,4.1,15-09-2026,Low Risk
+INSP-0334,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,7.6,6.1,Medium,Yes,711.0,3,9.4,10-03-2026,Low Risk
+INSP-0335,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,7.7,6.2,Medium,Yes,457.0,7,3.0,19-06-2026,Low Risk
+INSP-0336,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,5.8,6.7,Low,Yes,632.0,7,7.1,28-01-2026,High Risk
+INSP-0337,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,6.7,6.0,Low,Yes,570.0,5,9.9,23-05-2026,Low Risk
+INSP-0338,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,8.7,8.2,Medium,Yes,320.0,2,0.5,24-08-2026,Low Risk
+INSP-0339,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,9.1,4.7,Medium,Yes,252.0,3,3.3,23-09-2026,Low Risk
+INSP-0340,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,9.6,6.8,Low,Yes,493.0,5,13.4,15-03-2026,Low Risk
+INSP-0341,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,9.1,8.1,Low,Yes,271.0,4,6.4,28-07-2026,Low Risk
+INSP-0342,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,4.6,6.6,Medium,Yes,663.0,9,8.4,31-07-2026,High Risk
+INSP-0343,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,6.5,7.2,Medium,Yes,774.0,7,1.6,01-03-2026,High Risk
+INSP-0344,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,8.0,5.2,Medium,Yes,461.0,3,1.5,27-04-2026,Low Risk
+INSP-0345,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,9.0,7.3,Low,Yes,479.0,3,2.8,11-09-2026,Low Risk
+INSP-0346,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,7.7,5.6,Medium,Yes,263.0,2,4.7,15-06-2026,Low Risk
+INSP-0347,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,6.7,7.1,Medium,Yes,434.0,5,4.5,03-03-2026,High Risk
+INSP-0348,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,7.0,5.9,Medium,Yes,594.0,6,3.1,18-02-2026,Low Risk
+INSP-0349,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,8.4,6.7,Medium,Yes,307.0,4,3.9,11-07-2026,Low Risk
+INSP-0350,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,8.7,5.5,Low,Yes,298.0,2,1.4,12-07-2026,Low Risk
+INSP-0351,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,7.2,6.8,Medium,Yes,697.0,9,6.4,07-08-2026,Low Risk
+INSP-0352,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,8.0,7.7,Low,Yes,140.0,9,15.7,22-06-2026,Low Risk
+INSP-0353,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,6.8,6.1,High,Yes,612.0,5,5.7,23-09-2026,Low Risk
+INSP-0354,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,7.2,6.7,Medium,Yes,162.0,7,11.6,30-01-2026,High Risk
+INSP-0355,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,5.8,7.3,Medium,Yes,431.0,3,12.1,19-06-2026,High Risk
+INSP-0356,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,8.8,6.1,Medium,Yes,227.0,4,4.3,12-06-2026,Low Risk
+INSP-0357,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,7.3,7.4,Medium,Yes,729.0,4,2.9,08-05-2026,Low Risk
+INSP-0358,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,5.0,8.7,High,Yes,440.0,8,3.5,15-06-2026,High Risk
+INSP-0359,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,8.8,6.5,Low,Yes,245.0,5,10.1,21-05-2026,High Risk
+INSP-0360,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,7.3,6.1,Low,Yes,1012.0,6,8.7,30-07-2026,Low Risk
+INSP-0361,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,6.3,6.9,Medium,Yes,252.0,5,7.5,22-04-2026,High Risk
+INSP-0362,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,5.5,8.6,Medium,Yes,442.0,6,5.1,28-06-2026,High Risk
+INSP-0363,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,9.9,6.0,Medium,Yes,189.0,3,2.7,19-01-2026,Low Risk
+INSP-0364,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,5.9,8.6,Low,No,613.0,8,5.4,26-09-2026,High Risk
+INSP-0365,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,6.0,7.4,Medium,Yes,557.0,6,9.6,03-08-2026,High Risk
+INSP-0366,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,8.7,6.5,Medium,Yes,246.0,4,6.0,05-04-2026,Low Risk
+INSP-0367,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,6.5,7.3,Medium,Yes,769.0,3,4.5,17-09-2026,High Risk
+INSP-0368,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,7.6,7.0,Low,Yes,661.0,2,2.1,26-08-2026,Low Risk
+INSP-0369,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,10.0,4.9,Low,Yes,274.0,2,9.7,14-04-2026,Low Risk
+INSP-0370,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,7.3,8.9,Low,Yes,694.0,2,4.0,09-08-2026,High Risk
+INSP-0371,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,5.7,6.8,Medium,No,882.0,10,13.1,27-07-2026,High Risk
+INSP-0372,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,7.4,6.8,Medium,Yes,267.0,5,3.9,22-09-2026,Low Risk
+INSP-0373,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,7.7,7.6,Medium,Yes,163.0,6,3.8,08-04-2026,Low Risk
+INSP-0374,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,6.8,6.6,High,Yes,796.0,11,3.5,05-01-2026,High Risk
+INSP-0375,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,7.6,8.9,Low,Yes,559.0,8,7.2,01-08-2026,Low Risk
+INSP-0376,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,7.7,6.9,Low,Yes,169.0,2,8.3,04-01-2026,Low Risk
+INSP-0377,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,8.7,6.9,Medium,Yes,351.0,1,4.1,08-07-2026,Low Risk
+INSP-0378,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,10.0,7.5,Low,Yes,845.0,5,10.8,25-06-2026,Low Risk
+INSP-0379,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,7.2,6.1,Low,Yes,639.0,6,10.5,03-03-2026,Low Risk
+INSP-0380,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,8.3,6.7,Medium,Yes,266.0,2,1.9,17-05-2026,Low Risk
+INSP-0381,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,7.7,7.6,Medium,Yes,479.0,7,9.5,29-04-2026,High Risk
+INSP-0382,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,9.0,9.0,Medium,Yes,378.0,9,4.9,19-01-2026,Low Risk
+INSP-0383,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,6.4,6.1,Medium,Yes,800.0,16,9.9,24-08-2026,High Risk
+INSP-0384,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,9.2,4.7,Low,Yes,459.0,2,9.8,28-03-2026,Low Risk
+INSP-0385,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,7.6,7.8,Low,Yes,653.0,6,2.6,22-06-2026,Low Risk
+INSP-0386,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,5.7,9.0,Medium,Yes,446.0,5,1.1,13-08-2026,High Risk
+INSP-0387,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,7.8,6.1,Low,Yes,673.0,8,19.4,11-07-2026,High Risk
+INSP-0388,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,8.0,6.2,Medium,Yes,698.0,4,8.9,19-05-2026,High Risk
+INSP-0389,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,5.0,6.5,Medium,Yes,478.0,12,3.3,07-03-2026,High Risk
+INSP-0390,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,8.2,6.3,Medium,Yes,586.0,8,2.3,02-09-2026,Low Risk
+INSP-0391,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,6.9,8.3,Low,Yes,579.0,8,5.7,31-08-2026,High Risk
+INSP-0392,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,8.4,6.0,Low,Yes,379.0,7,5.7,21-09-2026,Low Risk
+INSP-0393,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,6.2,7.0,High,Yes,956.0,6,14.9,23-01-2026,High Risk
+INSP-0394,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,7.8,5.9,High,Yes,218.0,7,14.2,12-03-2026,High Risk
+INSP-0395,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,8.1,6.9,Low,No,304.0,5,1.4,07-05-2026,Low Risk
+INSP-0396,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,6.2,7.3,Medium,Yes,444.0,4,7.9,05-03-2026,High Risk
+INSP-0397,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,6.7,8.0,Low,Yes,684.0,7,5.9,09-03-2026,High Risk
+INSP-0398,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,9.0,4.6,Low,Yes,208.0,5,11.0,07-07-2026,Low Risk
+INSP-0399,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,6.8,7.5,Medium,Yes,326.0,5,8.4,16-03-2026,High Risk
+INSP-0400,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,6.1,5.8,Medium,Yes,602.0,7,15.4,21-04-2026,High Risk
+INSP-0401,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,6.5,8.1,Medium,Yes,628.0,8,6.8,02-07-2026,High Risk
+INSP-0402,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,7.0,6.4,Medium,Yes,266.0,10,3.7,19-02-2026,High Risk
+INSP-0403,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,5.1,7.0,Medium,Yes,507.0,4,6.2,18-08-2026,High Risk
+INSP-0404,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,6.9,6.0,Low,Yes,464.0,3,2.7,18-04-2026,Low Risk
+INSP-0405,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,10.0,6.8,Medium,Yes,448.0,6,6.2,28-05-2026,Low Risk
+INSP-0406,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,7.1,7.0,Medium,Yes,278.0,8,4.7,23-05-2026,High Risk
+INSP-0407,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,6.4,6.1,Low,Yes,247.0,5,13.4,20-09-2026,High Risk
+INSP-0408,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,6.9,8.0,Medium,Yes,769.0,7,5.5,28-01-2026,High Risk
+INSP-0409,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,8.2,5.8,Low,Yes,423.0,5,2.6,09-06-2026,Low Risk
+INSP-0410,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,7.7,7.4,Low,Yes,331.0,3,2.7,09-08-2026,Low Risk
+INSP-0411,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,9.1,6.0,Low,Yes,561.0,4,12.0,15-02-2026,Low Risk
+INSP-0412,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,5.9,6.2,Medium,Yes,871.0,7,3.3,26-05-2026,High Risk
+INSP-0413,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,8.7,6.6,Low,Yes,919.0,4,7.7,31-01-2026,Low Risk
+INSP-0414,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,5.9,7.8,Medium,Yes,266.0,5,1.3,30-07-2026,Low Risk
+INSP-0415,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,10.0,7.0,Low,No,180.0,5,3.1,10-03-2026,Low Risk
+INSP-0416,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,7.8,7.3,Medium,Yes,159.0,7,5.5,16-08-2026,Low Risk
+INSP-0417,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,7.4,8.5,Medium,Yes,490.0,8,18.3,11-06-2026,High Risk
+INSP-0418,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,5.9,5.8,Medium,Yes,413.0,8,14.2,06-06-2026,High Risk
+INSP-0419,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,6.9,5.5,High,Yes,478.0,8,18.3,08-02-2026,High Risk
+INSP-0420,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,7.3,6.7,Medium,Yes,728.0,10,14.9,05-06-2026,High Risk
+INSP-0421,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,8.5,8.0,Medium,Yes,228.0,5,11.9,25-01-2026,High Risk
+INSP-0422,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,10.0,6.6,Medium,Yes,210.0,6,6.7,14-06-2026,Low Risk
+INSP-0423,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,10.0,6.2,Low,Yes,236.0,5,6.3,29-07-2026,Low Risk
+INSP-0424,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,6.1,6.6,Medium,No,575.0,10,2.0,12-07-2026,Low Risk
+INSP-0425,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,7.2,6.9,Low,Yes,574.0,4,4.0,27-04-2026,Low Risk
+INSP-0426,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,6.7,6.8,Medium,Yes,740.0,6,2.4,10-05-2026,High Risk
+INSP-0427,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,8.7,6.0,Medium,Yes,184.0,3,6.3,19-04-2026,Low Risk
+INSP-0428,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,7.6,5.8,Low,Yes,170.0,4,3.4,07-03-2026,Low Risk
+INSP-0429,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,6.7,6.6,Low,Yes,478.0,3,2.2,28-07-2026,Low Risk
+INSP-0430,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,9.0,6.0,Medium,Yes,303.0,3,10.1,26-08-2026,Low Risk
+INSP-0431,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,5.9,6.6,Medium,Yes,549.0,2,7.8,08-03-2026,High Risk
+INSP-0432,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,7.6,5.9,Medium,Yes,558.0,5,10.2,19-01-2026,High Risk
+INSP-0433,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,7.3,8.5,High,Yes,666.0,4,7.2,10-07-2026,High Risk
+INSP-0434,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,7.2,5.9,Low,Yes,771.0,4,4.4,01-04-2026,Low Risk
+INSP-0435,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,7.2,7.6,Low,Yes,891.0,7,1.6,17-08-2026,Low Risk
+INSP-0436,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,8.0,7.0,Medium,Yes,167.0,6,2.6,22-08-2026,Low Risk
+INSP-0437,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,6.7,6.7,Medium,Yes,633.0,5,5.3,02-07-2026,High Risk
+INSP-0438,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,6.9,8.6,Medium,Yes,302.0,4,2.8,14-01-2026,Low Risk
+INSP-0439,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,8.0,6.8,Medium,Yes,480.0,10,1.9,13-07-2026,Low Risk
+INSP-0440,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,7.8,7.0,Low,Yes,800.0,4,2.5,08-07-2026,Low Risk
+INSP-0441,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,8.8,5.2,Medium,Yes,257.0,4,6.8,28-08-2026,Low Risk
+INSP-0442,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,7.3,5.6,High,No,906.0,10,6.5,12-09-2026,High Risk
+INSP-0443,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,7.8,7.9,Medium,Yes,500.0,9,2.7,02-02-2026,Low Risk
+INSP-0444,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,8.8,7.2,Medium,No,317.0,10,7.7,16-02-2026,Low Risk
+INSP-0445,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,6.5,7.5,Medium,Yes,482.0,4,1.7,27-03-2026,High Risk
+INSP-0446,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,4.9,8.5,Medium,Yes,701.0,11,6.2,02-08-2026,High Risk
+INSP-0447,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,7.5,7.3,Medium,Yes,498.0,7,14.4,09-09-2026,High Risk
+INSP-0448,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,6.9,5.8,Medium,Yes,901.0,8,4.4,07-07-2026,Low Risk
+INSP-0449,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,8.2,6.9,Low,No,329.0,6,9.1,24-06-2026,Low Risk
+INSP-0450,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,6.5,5.4,Medium,Yes,589.0,5,5.4,12-06-2026,High Risk
+INSP-0451,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,6.9,7.0,Medium,Yes,609.0,6,7.4,04-07-2026,High Risk
+INSP-0452,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,9.4,7.3,Medium,Yes,522.0,8,12.8,12-06-2026,Low Risk
+INSP-0453,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,7.9,8.2,High,Yes,693.0,6,3.7,13-04-2026,Low Risk
+INSP-0454,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,6.7,8.2,Medium,Yes,159.0,8,5.0,06-08-2026,High Risk
+INSP-0455,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,6.2,6.2,Medium,Yes,798.0,12,0.9,28-03-2026,Low Risk
+INSP-0456,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,8.1,8.4,Medium,Yes,559.0,4,10.2,21-08-2026,High Risk
+INSP-0457,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,8.8,5.8,Low,Yes,493.0,7,7.7,14-07-2026,Low Risk
+INSP-0458,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,7.5,7.5,Medium,Yes,637.0,7,5.8,01-09-2026,Low Risk
+INSP-0459,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,6.7,7.9,Medium,Yes,644.0,12,3.8,13-09-2026,High Risk
+INSP-0460,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,5.0,7.6,Low,Yes,685.0,5,11.2,22-07-2026,High Risk
+INSP-0461,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,7.4,6.4,Medium,Yes,392.0,4,9.1,15-03-2026,High Risk
+INSP-0462,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,9.6,6.5,Medium,Yes,201.0,2,5.4,06-01-2026,Low Risk
+INSP-0463,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,7.2,5.9,Low,Yes,336.0,3,3.2,13-01-2026,Low Risk
+INSP-0464,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,6.4,5.7,Medium,Yes,602.0,4,4.7,10-04-2026,Low Risk
+INSP-0465,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,8.3,6.9,Low,Yes,270.0,8,11.3,07-08-2026,High Risk
+INSP-0466,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,9.0,5.4,Low,Yes,235.0,7,11.0,22-06-2026,Low Risk
+INSP-0467,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,7.6,5.9,High,No,353.0,4,3.4,06-01-2026,Low Risk
+INSP-0468,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,7.9,8.6,Low,Yes,598.0,9,5.1,23-05-2026,Low Risk
+INSP-0469,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,7.6,6.8,Medium,Yes,491.0,2,3.3,28-06-2026,Low Risk
+INSP-0470,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,7.5,6.8,Medium,Yes,752.0,3,1.7,10-03-2026,Low Risk
+INSP-0471,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,6.0,7.9,High,Yes,639.0,5,2.8,02-09-2026,High Risk
+INSP-0472,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,7.1,7.6,Medium,No,673.0,13,11.9,13-09-2026,High Risk
+INSP-0473,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,6.2,6.9,Medium,Yes,374.0,8,6.4,31-07-2026,High Risk
+INSP-0474,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,6.8,8.4,Medium,Yes,684.0,10,2.4,22-05-2026,Low Risk
+INSP-0475,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,6.8,8.0,Medium,Yes,245.0,9,9.1,02-08-2026,High Risk
+INSP-0476,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,8.5,6.5,Medium,Yes,160.0,4,9.8,16-09-2026,Low Risk
+INSP-0477,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,6.7,7.2,Medium,Yes,242.0,3,4.5,19-02-2026,Low Risk
+INSP-0478,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,7.5,7.5,High,Yes,835.0,5,11.3,08-07-2026,High Risk
+INSP-0479,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,6.5,7.5,Medium,Yes,337.0,5,19.0,06-08-2026,High Risk
+INSP-0480,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,6.3,8.4,Medium,Yes,425.0,10,5.2,12-01-2026,High Risk
+INSP-0481,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,7.2,7.9,Medium,Yes,566.0,6,2.3,13-01-2026,High Risk
+INSP-0482,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,9.0,7.0,Low,Yes,288.0,7,14.1,04-05-2026,Low Risk
+INSP-0483,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,5.9,7.4,High,Yes,715.0,8,5.4,07-06-2026,High Risk
+INSP-0484,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,8.3,6.2,Medium,Yes,221.0,6,17.8,10-05-2026,Low Risk
+INSP-0485,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,5.7,5.1,High,Yes,762.0,10,5.4,31-03-2026,High Risk
+INSP-0486,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,6.5,6.5,Low,No,900.0,10,7.4,22-07-2026,High Risk
+INSP-0487,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,5.9,7.8,High,Yes,624.0,12,4.6,17-07-2026,High Risk
+INSP-0488,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,10.0,5.5,Low,Yes,200.0,2,8.5,10-05-2026,Low Risk
+INSP-0489,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,5.8,6.9,High,Yes,370.0,8,12.1,29-03-2026,High Risk
+INSP-0490,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,8.8,5.1,Medium,Yes,245.0,4,2.5,26-05-2026,Low Risk
+INSP-0491,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,4.8,4.7,Medium,Yes,941.0,8,2.3,23-02-2026,High Risk
+INSP-0492,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,5.3,8.7,High,Yes,652.0,7,8.2,30-05-2026,High Risk
+INSP-0493,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,8.6,6.4,Medium,Yes,298.0,5,3.9,24-01-2026,Low Risk
+INSP-0494,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,7.7,8.2,Medium,No,253.0,4,3.3,23-08-2026,High Risk
+INSP-0495,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,8.1,8.4,Medium,Yes,467.0,11,13.9,17-06-2026,High Risk
+INSP-0496,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,6.5,7.9,Medium,Yes,439.0,6,11.6,21-05-2026,High Risk
+INSP-0497,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,9.7,8.0,Low,Yes,318.0,2,0.8,06-07-2026,Low Risk
+INSP-0498,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,9.5,7.3,Low,Yes,224.0,6,7.5,18-09-2026,Low Risk
+INSP-0499,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,6.3,7.4,Medium,Yes,817.0,6,2.1,03-09-2026,Low Risk
+INSP-0500,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,5.9,7.8,Medium,Yes,481.0,5,11.7,18-04-2026,High Risk
+INSP-0501,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,8.3,6.7,Medium,Yes,715.0,5,2.1,26-07-2026,Low Risk
+INSP-0502,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,7.3,6.5,Medium,Yes,682.0,3,4.2,23-03-2026,High Risk
+INSP-0503,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,6.3,6.5,High,Yes,449.0,10,5.4,26-04-2026,High Risk
+INSP-0504,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,8.1,8.0,Medium,Yes,267.0,9,2.5,23-03-2026,Low Risk
+INSP-0505,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,9.9,6.8,Low,Yes,632.0,3,7.1,10-08-2026,Low Risk
+INSP-0506,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,5.6,6.8,Medium,Yes,965.0,5,1.6,14-01-2026,High Risk
+INSP-0507,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,9.1,6.8,Medium,Yes,172.0,1,3.8,21-03-2026,Low Risk
+INSP-0508,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,7.2,7.5,Medium,Yes,666.0,7,8.7,20-07-2026,High Risk
+INSP-0509,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,8.2,5.8,Medium,Yes,827.0,3,6.9,11-03-2026,Low Risk
+INSP-0510,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,6.2,6.7,High,Yes,548.0,8,7.6,31-08-2026,High Risk
+INSP-0511,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,7.5,6.2,Medium,Yes,620.0,2,1.2,13-05-2026,Low Risk
+INSP-0512,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,7.9,7.6,Medium,No,643.0,8,0.9,18-02-2026,High Risk
+INSP-0513,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,6.8,7.9,Medium,Yes,606.0,3,1.4,20-06-2026,High Risk
+INSP-0514,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,8.2,6.1,Medium,Yes,305.0,5,6.9,06-09-2026,Low Risk
+INSP-0515,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,6.6,5.6,Low,Yes,491.0,10,10.1,05-05-2026,High Risk
+INSP-0516,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,6.8,8.1,Low,Yes,538.0,2,6.6,04-04-2026,Low Risk
+INSP-0517,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,6.6,6.4,Low,Yes,546.0,3,1.3,04-02-2026,Low Risk
+INSP-0518,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,7.3,6.2,Medium,Yes,850.0,5,4.6,22-09-2026,Low Risk
+INSP-0519,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,6.5,8.4,High,Yes,779.0,6,8.9,02-06-2026,High Risk
+INSP-0520,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,6.1,9.0,High,Yes,493.0,6,5.4,01-04-2026,High Risk
+INSP-0521,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,7.5,5.4,Low,Yes,243.0,2,8.7,11-09-2026,Low Risk
+INSP-0522,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,6.8,7.5,Low,Yes,873.0,7,9.4,05-09-2026,High Risk
+INSP-0523,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,5.8,6.4,Medium,Yes,304.0,5,2.6,11-03-2026,High Risk
+INSP-0524,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,9.1,5.5,Low,Yes,322.0,3,9.3,10-04-2026,Low Risk
+INSP-0525,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,7.9,6.2,Medium,Yes,890.0,6,13.5,24-03-2026,High Risk
+INSP-0526,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,7.8,5.0,Medium,Yes,338.0,8,7.8,12-08-2026,High Risk
+INSP-0527,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,5.9,8.0,Medium,Yes,290.0,8,13.6,07-03-2026,High Risk
+INSP-0528,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,7.3,6.1,Low,Yes,282.0,3,7.5,26-06-2026,Low Risk
+INSP-0529,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,8.9,5.9,Low,Yes,342.0,5,7.6,20-02-2026,Low Risk
+INSP-0530,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,6.0,7.2,Medium,Yes,551.0,8,12.9,04-03-2026,High Risk
+INSP-0531,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,5.7,8.0,High,Yes,800.0,3,3.6,17-03-2026,High Risk
+INSP-0532,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,9.4,6.2,Low,Yes,212.0,1,6.9,07-09-2026,Low Risk
+INSP-0533,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,8.8,5.4,Medium,Yes,346.0,3,1.1,24-01-2026,Low Risk
+INSP-0534,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,7.0,5.9,Medium,Yes,243.0,5,9.3,03-09-2026,Low Risk
+INSP-0535,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,7.1,5.9,Low,Yes,493.0,5,0.8,26-07-2026,Low Risk
+INSP-0536,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,5.2,9.7,Medium,Yes,711.0,6,2.1,18-02-2026,High Risk
+INSP-0537,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,9.4,8.3,Medium,Yes,194.0,4,7.1,21-09-2026,Low Risk
+INSP-0538,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,6.0,5.3,Low,Yes,1047.0,6,7.5,09-04-2026,High Risk
+INSP-0539,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,5.9,6.5,Medium,Yes,773.0,2,5.9,18-07-2026,High Risk
+INSP-0540,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,6.4,5.9,Low,Yes,950.0,10,10.9,15-03-2026,Low Risk
+INSP-0541,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,6.0,7.3,High,Yes,449.0,5,9.2,14-09-2026,High Risk
+INSP-0542,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,6.7,7.7,Low,Yes,976.0,6,4.1,23-02-2026,Low Risk
+INSP-0543,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,8.8,5.5,Medium,Yes,372.0,10,17.9,26-08-2026,High Risk
+INSP-0544,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,8.0,7.2,Medium,Yes,294.0,5,3.5,12-07-2026,Low Risk
+INSP-0545,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,7.7,7.3,Medium,No,285.0,7,9.1,27-07-2026,Low Risk
+INSP-0546,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,8.9,7.1,Low,Yes,206.0,1,0.5,01-02-2026,Low Risk
+INSP-0547,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,6.8,7.3,High,Yes,742.0,4,0.9,23-09-2026,Low Risk
+INSP-0548,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,6.6,6.5,High,Yes,957.0,8,3.8,11-02-2026,High Risk
+INSP-0549,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,7.2,6.1,Medium,Yes,432.0,4,5.7,03-07-2026,Low Risk
+INSP-0550,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,6.0,7.4,Medium,Yes,830.0,8,7.0,23-05-2026,High Risk
+INSP-0551,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,6.1,5.5,Medium,Yes,593.0,6,2.5,22-02-2026,Low Risk
+INSP-0552,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,10.0,7.7,Medium,Yes,271.0,4,2.2,28-05-2026,Low Risk
+INSP-0553,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,6.6,6.5,Low,Yes,252.0,4,2.9,10-02-2026,Low Risk
+INSP-0554,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,7.1,6.1,Medium,Yes,256.0,6,2.0,21-07-2026,High Risk
+INSP-0555,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,7.3,5.4,Medium,Yes,509.0,7,11.8,09-09-2026,Low Risk
+INSP-0556,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,8.0,6.8,Medium,Yes,291.0,8,3.1,03-07-2026,Low Risk
+INSP-0557,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,5.7,7.5,Medium,Yes,904.0,13,4.8,21-09-2026,High Risk
+INSP-0558,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,8.2,6.4,Medium,Yes,341.0,2,2.6,06-03-2026,Low Risk
+INSP-0559,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,6.3,9.4,Medium,Yes,561.0,7,3.5,09-09-2026,High Risk
+INSP-0560,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,8.9,8.1,Medium,Yes,381.0,6,26.5,03-06-2026,High Risk
+INSP-0561,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,9.7,5.7,Low,Yes,284.0,3,2.9,17-07-2026,Low Risk
+INSP-0562,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,7.5,5.1,Medium,Yes,493.0,6,1.6,17-07-2026,Low Risk
+INSP-0563,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,8.1,6.8,Low,Yes,262.0,4,4.3,02-05-2026,Low Risk
+INSP-0564,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,6.9,5.6,Medium,Yes,476.0,10,10.4,20-05-2026,High Risk
+INSP-0565,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,7.3,7.2,Medium,Yes,333.0,7,16.6,27-01-2026,High Risk
+INSP-0566,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,8.9,7.8,Low,Yes,200.0,5,3.7,01-01-2026,Low Risk
+INSP-0567,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,6.7,7.8,Medium,Yes,762.0,8,4.1,14-02-2026,Low Risk
+INSP-0568,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,9.1,8.1,Low,Yes,313.0,5,2.5,01-01-2026,Low Risk
+INSP-0569,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,6.5,5.9,Low,Yes,485.0,4,2.9,24-03-2026,Low Risk
+INSP-0570,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,5.7,6.5,Medium,Yes,611.0,9,7.2,28-05-2026,High Risk
+INSP-0571,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,7.5,8.2,Low,Yes,452.0,3,0.6,31-03-2026,Low Risk
+INSP-0572,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,7.6,7.4,Medium,Yes,231.0,2,2.9,20-04-2026,Low Risk
+INSP-0573,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,7.4,6.0,Low,Yes,405.0,6,10.9,25-08-2026,High Risk
+INSP-0574,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,8.4,6.9,High,Yes,672.0,1,4.0,30-03-2026,Low Risk
+INSP-0575,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,6.7,7.5,Medium,Yes,852.0,1,1.0,23-09-2026,Low Risk
+INSP-0576,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,8.9,7.0,Low,Yes,311.0,3,3.4,21-05-2026,Low Risk
+INSP-0577,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,7.0,9.4,Medium,Yes,525.0,7,8.6,28-02-2026,Low Risk
+INSP-0578,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,8.6,7.2,Medium,Yes,169.0,6,11.7,17-08-2026,High Risk
+INSP-0579,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,5.9,7.3,Medium,Yes,498.0,12,2.2,12-03-2026,High Risk
+INSP-0580,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,8.2,6.1,Low,Yes,839.0,4,4.0,17-07-2026,Low Risk
+INSP-0581,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,6.9,7.2,Medium,Yes,430.0,5,4.5,11-01-2026,Low Risk
+INSP-0582,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,5.8,7.1,Medium,Yes,888.0,5,4.7,03-01-2026,High Risk
+INSP-0583,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,6.0,7.0,Medium,Yes,941.0,7,15.7,09-05-2026,High Risk
+INSP-0584,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,7.4,7.7,Medium,Yes,569.0,3,7.8,30-01-2026,High Risk
+INSP-0585,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,5.6,4.5,Medium,Yes,669.0,4,3.3,24-05-2026,Low Risk
+INSP-0586,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,7.6,6.8,Low,Yes,580.0,4,9.5,05-01-2026,Low Risk
+INSP-0587,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,7.0,6.0,Low,Yes,549.0,6,8.0,29-03-2026,Low Risk
+INSP-0588,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,5.1,7.3,Medium,Yes,502.0,5,4.2,21-01-2026,High Risk
+INSP-0589,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,7.3,6.1,Medium,Yes,1016.0,8,6.7,04-01-2026,Low Risk
+INSP-0590,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,5.3,8.3,High,No,686.0,11,5.4,14-06-2026,High Risk
+INSP-0591,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,9.1,4.7,Medium,Yes,715.0,8,5.1,16-09-2026,Low Risk
+INSP-0592,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,8.5,8.2,High,Yes,141.0,7,9.0,28-03-2026,Low Risk
+INSP-0593,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,6.4,6.4,Medium,No,612.0,6,14.1,22-04-2026,High Risk
+INSP-0594,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,6.3,7.5,Low,Yes,217.0,6,3.7,12-06-2026,Low Risk
+INSP-0595,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,6.7,7.5,Low,Yes,733.0,4,4.6,19-06-2026,High Risk
+INSP-0596,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,7.1,6.9,Medium,Yes,810.0,8,2.9,25-09-2026,Low Risk
+INSP-0597,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,8.2,7.8,Medium,Yes,645.0,3,3.3,26-02-2026,Low Risk
+INSP-0598,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,7.8,5.5,Medium,Yes,647.0,8,0.6,05-01-2026,Low Risk
+INSP-0599,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,8.6,7.1,Low,Yes,248.0,1,4.1,25-01-2026,Low Risk
+INSP-0600,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,8.2,7.2,Low,Yes,865.0,8,4.0,17-06-2026,Low Risk
+INSP-0601,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,8.6,7.5,Low,Yes,895.0,4,2.3,31-03-2026,Low Risk
+INSP-0602,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,6.8,7.3,Low,Yes,429.0,5,4.1,15-02-2026,Low Risk
+INSP-0603,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,7.2,8.0,Low,Yes,493.0,4,8.7,15-02-2026,High Risk
+INSP-0604,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,6.5,8.3,Medium,Yes,183.0,8,1.8,20-05-2026,High Risk
+INSP-0605,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,7.7,6.7,Medium,Yes,400.0,12,2.2,28-07-2026,Low Risk
+INSP-0606,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,8.6,7.4,Medium,Yes,591.0,4,7.4,13-05-2026,Low Risk
+INSP-0607,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,9.3,7.9,Low,Yes,186.0,4,6.2,09-05-2026,Low Risk
+INSP-0608,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,6.3,5.8,Medium,Yes,855.0,4,12.4,20-03-2026,High Risk
+INSP-0609,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,6.9,5.8,Medium,Yes,200.0,3,10.5,16-06-2026,High Risk
+INSP-0610,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,6.3,6.5,Medium,Yes,934.0,11,9.3,04-08-2026,High Risk
+INSP-0611,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,6.0,7.2,Low,Yes,875.0,6,6.4,01-05-2026,High Risk
+INSP-0612,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,4.4,8.8,Medium,Yes,945.0,6,0.6,11-02-2026,High Risk
+INSP-0613,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,7.9,5.7,Medium,Yes,357.0,7,1.5,18-04-2026,Low Risk
+INSP-0614,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,8.1,6.2,Medium,Yes,244.0,7,3.2,05-02-2026,Low Risk
+INSP-0615,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,6.3,6.3,Low,Yes,853.0,8,9.2,05-09-2026,High Risk
+INSP-0616,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,7.3,5.4,Medium,Yes,680.0,4,10.4,02-02-2026,Low Risk
+INSP-0617,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,7.4,8.9,Medium,Yes,582.0,12,4.4,02-01-2026,Low Risk
+INSP-0618,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,7.0,5.6,Medium,Yes,671.0,5,3.3,23-07-2026,Low Risk
+INSP-0619,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,7.4,6.8,Low,Yes,332.0,5,5.1,07-06-2026,Low Risk
+INSP-0620,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,7.4,8.7,Medium,Yes,576.0,11,12.4,06-04-2026,High Risk
+INSP-0621,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,5.9,8.3,Low,No,620.0,4,3.0,24-09-2026,High Risk
+INSP-0622,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,9.2,7.3,Medium,Yes,305.0,3,5.7,11-03-2026,Low Risk
+INSP-0623,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,6.7,5.2,Low,Yes,564.0,5,7.7,31-03-2026,High Risk
+INSP-0624,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,8.5,6.7,Low,Yes,944.0,5,8.9,26-02-2026,Low Risk
+INSP-0625,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,6.4,6.2,Medium,Yes,940.0,3,9.1,01-01-2026,High Risk
+INSP-0626,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,8.8,6.5,Low,Yes,493.0,2,1.7,03-07-2026,Low Risk
+INSP-0627,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,4.8,8.5,Medium,Yes,666.0,7,2.7,09-01-2026,High Risk
+INSP-0628,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,8.6,8.4,Low,Yes,414.0,3,7.2,01-05-2026,Low Risk
+INSP-0629,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,5.8,7.9,Low,No,611.0,8,10.2,08-01-2026,High Risk
+INSP-0630,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,6.6,5.8,High,Yes,273.0,5,8.9,26-07-2026,High Risk
+INSP-0631,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,9.3,6.8,Medium,Yes,619.0,2,6.5,13-09-2026,Low Risk
+INSP-0632,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,8.6,5.5,Medium,Yes,190.0,3,3.0,02-01-2026,Low Risk
+INSP-0633,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,8.7,9.5,Medium,Yes,289.0,7,7.2,04-03-2026,Low Risk
+INSP-0634,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,6.4,7.4,Low,Yes,590.0,5,15.3,03-09-2026,High Risk
+INSP-0635,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,6.8,5.9,Low,Yes,425.0,6,10.1,06-05-2026,Low Risk
+INSP-0636,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,7.1,4.4,High,Yes,484.0,9,9.9,06-05-2026,High Risk
+INSP-0637,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,8.8,7.2,Medium,No,160.0,6,6.2,28-06-2026,Low Risk
+INSP-0638,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,7.1,6.1,Medium,Yes,483.0,8,2.3,14-08-2026,Low Risk
+INSP-0639,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,7.4,7.2,Low,No,493.0,6,9.5,19-07-2026,High Risk
+INSP-0640,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,7.8,5.8,Medium,No,389.0,8,2.9,15-02-2026,Low Risk
+INSP-0641,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,8.5,5.6,Medium,Yes,617.0,6,6.7,14-06-2026,Low Risk
+INSP-0642,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,5.8,7.1,Medium,Yes,705.0,2,1.5,10-08-2026,Low Risk
+INSP-0643,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,6.2,8.0,High,Yes,914.0,12,4.5,20-05-2026,High Risk
+INSP-0644,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,6.3,5.7,Medium,Yes,418.0,5,5.3,04-05-2026,Low Risk
+INSP-0645,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,5.8,7.1,Low,Yes,490.0,6,5.4,21-01-2026,Low Risk
+INSP-0646,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,5.7,5.8,Medium,Yes,529.0,100,4.1,18-05-2026,High Risk
+INSP-0647,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,8.7,6.1,Low,Yes,189.0,4,7.2,21-01-2026,Low Risk
+INSP-0648,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,6.6,6.1,High,Yes,517.0,6,1.9,25-03-2026,Low Risk
+INSP-0649,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,7.3,6.8,Low,Yes,318.0,3,3.0,10-02-2026,Low Risk
+INSP-0650,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,8.3,5.4,High,Yes,624.0,8,5.5,03-02-2026,Low Risk
+INSP-0651,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,5.9,6.4,High,Yes,624.0,7,3.8,20-08-2026,High Risk
+INSP-0652,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,7.9,5.8,High,Yes,846.0,7,10.0,25-09-2026,High Risk
+INSP-0653,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,7.7,5.1,Medium,Yes,868.0,9,4.3,21-02-2026,Low Risk
+INSP-0654,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,7.7,8.9,Medium,Yes,554.0,9,7.0,24-05-2026,High Risk
+INSP-0655,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,8.9,6.4,Medium,Yes,214.0,3,17.3,02-08-2026,High Risk
+INSP-0656,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,5.8,6.4,Low,No,760.0,9,6.3,12-03-2026,High Risk
+INSP-0657,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,6.6,5.7,Medium,Yes,510.0,11,6.7,18-08-2026,High Risk
+INSP-0658,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,9.1,6.3,Medium,Yes,219.0,5,1.6,06-05-2026,Low Risk
+INSP-0659,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,6.5,7.9,Medium,Yes,889.0,7,12.2,01-06-2026,High Risk
+INSP-0660,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,6.1,6.6,Medium,Yes,533.0,3,6.9,18-07-2026,High Risk
+INSP-0661,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,7.5,6.8,Low,Yes,563.0,10,7.9,13-02-2026,Low Risk
+INSP-0662,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,7.0,8.1,Medium,Yes,660.0,8,6.1,01-08-2026,High Risk
+INSP-0663,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,8.2,5.6,Medium,Yes,360.0,6,10.7,04-07-2026,Low Risk
+INSP-0664,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,6.0,8.6,Low,Yes,468.0,4,1.8,16-05-2026,High Risk
+INSP-0665,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,7.3,5.6,Low,Yes,700.0,5,3.2,20-07-2026,Low Risk
+INSP-0666,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,6.0,6.3,High,Yes,286.0,8,10.0,22-08-2026,High Risk
+INSP-0667,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,6.4,8.0,Medium,Yes,384.0,5,8.6,14-06-2026,Low Risk
+INSP-0668,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,6.0,6.5,High,Yes,592.0,10,4.1,16-05-2026,High Risk
+INSP-0669,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,10.0,6.8,Medium,Yes,144.0,4,3.6,21-06-2026,Low Risk
+INSP-0670,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,8.8,4.8,Low,Yes,544.0,2,4.5,17-07-2026,Low Risk
+INSP-0671,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,5.8,7.2,High,Yes,514.0,11,4.9,02-03-2026,High Risk
+INSP-0672,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,7.2,6.2,High,Yes,182.0,9,6.8,24-04-2026,High Risk
+INSP-0673,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,7.1,4.7,Low,Yes,595.0,100,2.7,18-05-2026,Low Risk
+INSP-0674,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,6.8,7.6,Medium,Yes,471.0,7,8.4,12-06-2026,High Risk
+INSP-0675,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,7.2,6.1,High,Yes,684.0,12,7.6,22-05-2026,High Risk
+INSP-0676,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,7.9,5.7,Low,Yes,203.0,1,1.0,22-08-2026,Low Risk
+INSP-0677,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,7.6,7.3,Medium,Yes,457.0,4,6.1,26-03-2026,High Risk
+INSP-0678,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,6.3,6.8,Medium,Yes,670.0,9,2.2,07-06-2026,Low Risk
+INSP-0679,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,6.7,4.4,High,Yes,542.0,7,3.6,29-05-2026,Low Risk
+INSP-0680,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,4.9,7.2,Medium,Yes,782.0,11,3.6,08-01-2026,High Risk
+INSP-0681,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,6.2,8.0,High,Yes,299.0,3,10.0,22-02-2026,High Risk
+INSP-0682,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,6.8,7.5,High,Yes,555.0,13,11.8,16-07-2026,High Risk
+INSP-0683,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,5.8,7.8,Low,Yes,492.0,4,3.9,13-04-2026,High Risk
+INSP-0684,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,6.8,6.7,Medium,No,571.0,8,3.9,01-06-2026,High Risk
+INSP-0685,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,5.4,6.7,Low,Yes,318.0,7,4.8,28-03-2026,Low Risk
+INSP-0686,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,6.9,7.9,Low,Yes,1014.0,6,8.2,29-07-2026,High Risk
+INSP-0687,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,7.0,5.9,Low,Yes,161.0,7,8.1,24-04-2026,High Risk
+INSP-0688,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,7.0,7.7,Medium,Yes,480.0,7,10.9,11-06-2026,High Risk
+INSP-0689,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,9.0,5.7,Low,Yes,194.0,6,6.3,03-01-2026,Low Risk
+INSP-0690,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,8.8,7.2,Low,Yes,191.0,5,5.6,08-01-2026,Low Risk
+INSP-0691,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,6.6,8.0,Medium,Yes,518.0,8,10.6,11-09-2026,High Risk
+INSP-0692,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,8.1,5.9,Medium,Yes,483.0,4,4.6,24-03-2026,Low Risk
+INSP-0693,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,7.4,4.9,Medium,Yes,368.0,9,11.3,14-02-2026,High Risk
+INSP-0694,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,8.2,7.2,Medium,Yes,237.0,5,7.7,05-07-2026,Low Risk
+INSP-0695,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,7.1,7.0,Medium,Yes,576.0,7,1.1,22-09-2026,Low Risk
+INSP-0696,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,9.5,6.9,Medium,Yes,387.0,4,5.6,11-03-2026,Low Risk
+INSP-0697,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,6.4,7.4,Medium,No,541.0,12,1.8,06-08-2026,High Risk
+INSP-0698,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,7.9,6.2,Medium,Yes,248.0,3,3.1,03-02-2026,Low Risk
+INSP-0699,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,7.8,6.6,Low,Yes,314.0,5,6.0,29-07-2026,Low Risk
+INSP-0700,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,7.1,6.7,Low,Yes,909.0,8,10.8,14-06-2026,Low Risk
+INSP-0701,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,5.5,5.4,Medium,Yes,946.0,7,1.9,14-03-2026,Low Risk
+INSP-0702,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,8.1,5.8,Medium,Yes,454.0,4,3.5,01-06-2026,Low Risk
+INSP-0703,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,7.0,7.6,Medium,Yes,237.0,9,3.0,17-09-2026,Low Risk
+INSP-0704,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,7.4,8.1,Medium,No,499.0,9,4.5,02-05-2026,High Risk
+INSP-0705,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,8.3,5.2,Medium,Yes,298.0,2,3.3,14-06-2026,Low Risk
+INSP-0706,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,7.1,8.3,High,No,689.0,7,0.5,18-02-2026,High Risk
+INSP-0707,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,8.0,6.4,Medium,Yes,498.0,9,11.4,20-01-2026,Low Risk
+INSP-0708,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,8.0,5.0,Low,No,903.0,5,10.7,05-04-2026,Low Risk
+INSP-0709,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,7.9,5.1,Low,Yes,5000.0,6,5.3,09-05-2026,Low Risk
+INSP-0710,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,7.5,7.7,Medium,Yes,533.0,6,7.6,23-09-2026,High Risk
+INSP-0711,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,9.4,5.5,Medium,No,227.0,5,3.9,13-07-2026,Low Risk
+INSP-0712,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,7.8,6.8,High,Yes,548.0,3,6.4,05-01-2026,Low Risk
+INSP-0713,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,7.5,5.1,Medium,Yes,448.0,8,3.2,23-04-2026,Low Risk
+INSP-0714,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,6.1,6.8,Low,Yes,620.0,6,10.2,13-06-2026,High Risk
+INSP-0715,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,8.4,7.2,Medium,No,290.0,8,6.8,02-08-2026,High Risk
+INSP-0716,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,7.1,7.9,High,Yes,378.0,8,8.5,21-05-2026,High Risk
+INSP-0717,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,6.3,8.2,Medium,Yes,642.0,13,18.5,22-09-2026,High Risk
+INSP-0718,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,7.6,6.2,Medium,Yes,193.0,4,9.8,07-04-2026,Low Risk
+INSP-0719,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,7.3,6.9,Medium,Yes,328.0,5,12.9,28-04-2026,High Risk
+INSP-0720,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,8.5,7.6,Medium,Yes,300.0,5,10.9,21-03-2026,High Risk
+INSP-0721,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,6.5,6.9,Medium,Yes,929.0,5,9.1,27-08-2026,High Risk
+INSP-0722,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,6.3,7.4,High,Yes,615.0,3,4.9,25-03-2026,High Risk
+INSP-0723,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,6.1,4.6,Medium,Yes,293.0,4,6.9,15-09-2026,High Risk
+INSP-0724,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,7.5,7.3,Medium,No,805.0,11,6.1,31-01-2026,Low Risk
+INSP-0725,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,8.0,7.6,Low,Yes,358.0,7,1.4,18-07-2026,Low Risk
+INSP-0726,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,7.0,7.2,Medium,Yes,438.0,6,5.0,25-02-2026,High Risk
+INSP-0727,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,6.6,6.8,Medium,Yes,302.0,6,1.7,19-07-2026,Low Risk
+INSP-0728,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,7.3,7.3,Medium,Yes,391.0,9,4.3,15-07-2026,High Risk
+INSP-0729,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,7.3,7.4,High,Yes,486.0,9,8.1,04-05-2026,High Risk
+INSP-0730,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,8.9,6.7,Medium,Yes,946.0,10,5.9,11-09-2026,Low Risk
+INSP-0731,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,6.8,6.1,Medium,Yes,532.0,12,1.1,11-03-2026,Low Risk
+INSP-0732,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,6.8,6.2,Medium,Yes,571.0,12,5.5,14-04-2026,Low Risk
+INSP-0733,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,7.8,8.4,Low,Yes,654.0,6,5.0,15-04-2026,High Risk
+INSP-0734,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,8.1,6.7,Low,Yes,598.0,7,11.7,19-09-2026,Low Risk
+INSP-0735,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,7.9,8.4,Medium,Yes,558.0,2,0.8,30-07-2026,High Risk
+INSP-0736,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,7.3,8.7,Medium,Yes,557.0,6,5.3,26-09-2026,High Risk
+INSP-0737,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,8.0,6.4,Medium,No,275.0,10,10.0,04-09-2026,Low Risk
+INSP-0738,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,8.3,5.8,Low,Yes,390.0,8,11.1,10-06-2026,Low Risk
+INSP-0739,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,7.5,6.3,Medium,Yes,268.0,5,3.6,25-07-2026,Low Risk
+INSP-0740,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,7.9,6.6,Low,Yes,457.0,4,13.7,19-07-2026,Low Risk
+INSP-0741,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,6.8,7.6,Low,Yes,193.0,6,21.6,18-06-2026,High Risk
+INSP-0742,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,6.3,9.7,Medium,Yes,202.0,10,1.4,29-03-2026,High Risk
+INSP-0743,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,6.3,7.6,Low,Yes,325.0,12,9.7,16-03-2026,Low Risk
+INSP-0744,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,9.2,6.6,Low,Yes,284.0,3,14.2,04-03-2026,High Risk
+INSP-0745,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,6.0,6.8,Medium,Yes,399.0,6,4.0,19-03-2026,High Risk
+INSP-0746,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,7.5,7.0,High,Yes,630.0,7,4.2,05-07-2026,High Risk
+INSP-0747,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,9.5,5.6,Low,Yes,242.0,1,2.4,07-01-2026,Low Risk
+INSP-0748,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,6.9,6.0,Medium,Yes,625.0,6,3.0,18-07-2026,Low Risk
+INSP-0749,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,6.7,6.8,Medium,Yes,854.0,12,5.0,31-08-2026,High Risk
+INSP-0750,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,6.8,6.0,Medium,Yes,466.0,4,4.7,22-07-2026,Low Risk
+INSP-0751,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,8.3,6.3,Medium,Yes,500.0,4,2.4,22-09-2026,Low Risk
+INSP-0752,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,5.9,6.6,Medium,Yes,406.0,8,6.5,08-03-2026,High Risk
+INSP-0753,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,7.8,8.2,Low,Yes,347.0,3,6.7,30-04-2026,Low Risk
+INSP-0754,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,7.2,5.5,Medium,Yes,634.0,4,11.8,03-03-2026,High Risk
+INSP-0755,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,8.7,4.1,Low,Yes,280.0,3,2.0,08-01-2026,Low Risk
+INSP-0756,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,7.3,7.9,High,Yes,5000.0,10,12.0,09-04-2026,High Risk
+INSP-0757,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,7.7,6.7,Low,Yes,911.0,8,4.5,07-05-2026,Low Risk
+INSP-0758,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,6.0,7.4,Medium,Yes,884.0,5,4.1,15-05-2026,High Risk
+INSP-0759,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,8.2,6.3,Medium,Yes,794.0,5,4.7,20-09-2026,Low Risk
+INSP-0760,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,6.2,7.5,Low,Yes,311.0,4,1.7,14-09-2026,Low Risk
+INSP-0761,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,6.1,5.9,Medium,Yes,436.0,4,5.7,26-02-2026,High Risk
+INSP-0762,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,8.6,7.0,Low,Yes,653.0,7,6.8,12-07-2026,Low Risk
+INSP-0763,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,5.8,6.3,Low,Yes,422.0,6,4.8,13-08-2026,High Risk
+INSP-0764,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,10.0,6.0,Low,Yes,201.0,2,10.5,15-05-2026,Low Risk
+INSP-0765,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,6.1,7.6,Medium,No,852.0,12,5.4,26-09-2026,High Risk
+INSP-0766,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,6.7,6.8,High,Yes,716.0,7,6.4,27-02-2026,High Risk
+INSP-0767,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,7.5,7.4,Medium,Yes,500.0,9,6.2,01-05-2026,Low Risk
+INSP-0768,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,7.4,8.1,Medium,Yes,606.0,9,1.5,20-06-2026,Low Risk
+INSP-0769,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,7.4,8.8,Medium,Yes,382.0,5,5.7,21-07-2026,Low Risk
+INSP-0770,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,8.3,6.6,Low,Yes,571.0,5,0.8,14-03-2026,Low Risk
+INSP-0771,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,6.8,5.9,Low,Yes,323.0,11,9.2,01-01-2026,High Risk
+INSP-0772,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,8.8,5.2,Low,Yes,224.0,4,2.0,14-05-2026,Low Risk
+INSP-0773,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,6.1,6.8,Low,Yes,409.0,6,6.6,13-03-2026,Low Risk
+INSP-0774,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,6.7,8.2,High,Yes,593.0,4,8.6,27-03-2026,High Risk
+INSP-0775,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,7.2,7.6,High,Yes,307.0,4,11.7,17-03-2026,High Risk
+INSP-0776,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,7.3,5.9,Medium,No,818.0,10,6.3,18-09-2026,High Risk
+INSP-0777,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,5.0,5.7,Medium,Yes,608.0,9,0.8,06-04-2026,High Risk
+INSP-0778,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,6.3,7.4,Medium,Yes,703.0,7,7.5,12-08-2026,High Risk
+INSP-0779,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,7.8,7.7,Medium,Yes,270.0,12,3.2,28-08-2026,Low Risk
+INSP-0780,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,7.3,7.9,Medium,Yes,640.0,7,12.3,06-02-2026,High Risk
+INSP-0781,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,7.3,7.5,Low,Yes,933.0,4,8.1,18-08-2026,Low Risk
+INSP-0782,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,7.8,8.5,Medium,Yes,955.0,10,9.1,05-03-2026,High Risk
+INSP-0783,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,9.8,6.2,Low,No,193.0,2,9.6,02-06-2026,Low Risk
+INSP-0784,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,8.6,5.5,Medium,Yes,259.0,4,5.6,07-01-2026,Low Risk
+INSP-0785,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,7.2,5.1,Medium,Yes,299.0,2,6.0,31-03-2026,Low Risk
+INSP-0786,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,8.0,7.3,Medium,Yes,631.0,6,3.8,18-02-2026,Low Risk
+INSP-0787,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,6.7,8.0,Medium,Yes,159.0,9,2.1,04-09-2026,Low Risk
+INSP-0788,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,9.9,8.2,Low,Yes,532.0,2,1.6,25-05-2026,Low Risk
+INSP-0789,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,6.9,8.8,Medium,Yes,783.0,8,1.6,25-03-2026,Low Risk
+INSP-0790,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,6.7,6.7,Low,No,785.0,8,12.4,04-09-2026,High Risk
+INSP-0791,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,6.1,6.9,Medium,Yes,273.0,6,2.3,25-04-2026,High Risk
+INSP-0792,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,7.6,7.0,Medium,Yes,808.0,9,10.2,18-09-2026,High Risk
+INSP-0793,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,5.5,8.3,Medium,Yes,477.0,9,2.1,26-07-2026,High Risk
+INSP-0794,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,8.3,8.6,Medium,No,779.0,10,7.7,24-04-2026,High Risk
+INSP-0795,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,7.2,6.0,High,Yes,872.0,8,1.0,03-08-2026,Low Risk
+INSP-0796,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,7.4,5.1,Medium,Yes,285.0,2,6.7,15-08-2026,High Risk
+INSP-0797,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,7.3,8.6,Medium,Yes,282.0,6,9.3,04-08-2026,High Risk
+INSP-0798,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,7.2,7.0,Medium,Yes,221.0,6,5.3,01-03-2026,Low Risk
+INSP-0799,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,5.6,7.7,Medium,Yes,670.0,9,5.4,12-07-2026,High Risk
+INSP-0800,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,7.1,7.2,High,Yes,774.0,6,6.6,04-06-2026,High Risk
+INSP-0801,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,7.7,7.4,Medium,Yes,910.0,13,14.3,22-02-2026,High Risk
+INSP-0802,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,4.9,7.2,Medium,Yes,546.0,8,12.5,05-05-2026,High Risk
+INSP-0803,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,7.6,6.4,Medium,Yes,237.0,7,20.4,12-09-2026,High Risk
+INSP-0804,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,7.6,6.9,Medium,Yes,307.0,8,6.6,09-08-2026,High Risk
+INSP-0805,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,8.0,7.1,Medium,Yes,584.0,7,4.3,08-08-2026,Low Risk
+INSP-0806,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,6.0,7.0,High,Yes,594.0,5,7.2,04-09-2026,High Risk
+INSP-0807,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,8.0,7.5,Medium,Yes,622.0,7,3.5,06-07-2026,Low Risk
+INSP-0808,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,8.0,9.7,Medium,Yes,446.0,7,2.0,28-08-2026,High Risk
+INSP-0809,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,9.0,5.9,Medium,Yes,242.0,2,5.0,27-07-2026,Low Risk
+INSP-0810,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,5.7,8.8,High,No,776.0,10,4.4,15-03-2026,High Risk
+INSP-0811,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,6.5,10.0,Low,Yes,564.0,3,2.7,06-08-2026,High Risk
+INSP-0812,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,8.2,6.5,Medium,Yes,390.0,8,16.3,27-09-2026,High Risk
+INSP-0813,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,8.5,7.1,Medium,No,599.0,10,4.0,04-04-2026,Low Risk
+INSP-0814,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,7.0,6.7,Medium,Yes,930.0,12,8.2,07-04-2026,High Risk
+INSP-0815,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,6.1,7.3,Medium,Yes,689.0,10,1.6,24-01-2026,High Risk
+INSP-0816,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,7.8,9.5,Medium,Yes,754.0,9,6.3,09-02-2026,High Risk
+INSP-0817,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,7.3,6.6,Medium,Yes,877.0,11,5.4,22-02-2026,High Risk
+INSP-0818,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,5.1,6.0,Low,Yes,792.0,8,5.5,23-05-2026,High Risk
+INSP-0819,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,3.8,7.2,High,Yes,901.0,15,9.1,14-03-2026,High Risk
+INSP-0820,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,4.9,6.0,Medium,Yes,583.0,12,5.3,22-09-2026,High Risk
+INSP-0821,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,6.4,7.2,Medium,Yes,446.0,5,0.5,17-08-2026,Low Risk
+INSP-0822,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,5.6,5.2,High,Yes,493.0,12,4.1,05-08-2026,Low Risk
+INSP-0823,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,6.1,7.3,High,Yes,737.0,7,6.3,10-06-2026,High Risk
+INSP-0824,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,8.0,7.3,Medium,Yes,692.0,5,5.1,29-08-2026,Low Risk
+INSP-0825,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,5.7,4.4,Medium,Yes,510.0,10,12.0,03-06-2026,High Risk
+INSP-0826,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,5.6,7.1,Medium,Yes,553.0,7,3.8,27-09-2026,High Risk
+INSP-0827,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,6.5,7.6,High,Yes,667.0,4,5.5,18-07-2026,High Risk
+INSP-0828,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,9.2,6.8,Low,Yes,403.0,0,1.7,24-02-2026,Low Risk
+INSP-0829,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,5.0,7.6,High,Yes,452.0,8,4.3,18-08-2026,High Risk
+INSP-0830,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,7.1,8.7,Low,No,862.0,14,10.9,07-09-2026,High Risk
+INSP-0831,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,8.4,5.8,High,Yes,275.0,4,1.0,07-04-2026,Low Risk
+INSP-0832,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,6.6,7.2,Medium,Yes,343.0,10,3.3,06-07-2026,Low Risk
+INSP-0833,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,6.3,7.7,Medium,Yes,888.0,5,10.6,12-08-2026,High Risk
+INSP-0834,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,7.5,4.2,Medium,Yes,432.0,3,6.1,15-09-2026,Low Risk
+INSP-0835,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,5.9,6.6,High,Yes,487.0,8,10.0,09-04-2026,High Risk
+INSP-0836,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,6.7,6.9,Medium,Yes,668.0,12,5.1,12-09-2026,High Risk
+INSP-0837,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,8.4,6.2,High,Yes,725.0,6,1.1,04-09-2026,Low Risk
+INSP-0838,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,5.6,8.1,Medium,Yes,500.0,6,14.9,18-03-2026,High Risk
+INSP-0839,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,10.0,6.3,Medium,Yes,234.0,3,3.0,02-08-2026,Low Risk
+INSP-0840,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,7.5,7.0,Low,Yes,345.0,5,1.5,28-05-2026,Low Risk
+INSP-0841,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,8.0,8.7,Low,Yes,274.0,6,11.3,08-06-2026,High Risk
+INSP-0842,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,4.8,6.4,Medium,Yes,619.0,6,0.8,28-04-2026,High Risk
+INSP-0843,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,6.7,6.4,Medium,Yes,754.0,8,4.5,30-07-2026,Low Risk
+INSP-0844,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,8.9,6.3,Low,No,677.0,5,2.3,25-01-2026,Low Risk
+INSP-0845,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,8.3,6.5,Medium,Yes,280.0,9,2.6,12-02-2026,Low Risk
+INSP-0846,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,4.7,6.4,High,Yes,496.0,7,4.3,20-05-2026,High Risk
+INSP-0847,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,9.6,8.5,Medium,Yes,157.0,5,6.8,16-03-2026,Low Risk
+INSP-0848,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,6.9,6.2,Medium,Yes,372.0,8,7.5,17-03-2026,High Risk
+INSP-0849,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,7.8,8.3,Medium,Yes,238.0,6,7.4,02-06-2026,Low Risk
+INSP-0850,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,7.0,6.3,High,Yes,777.0,5,2.6,04-06-2026,Low Risk
+INSP-0851,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,7.0,7.8,High,No,563.0,9,7.1,14-07-2026,High Risk
+INSP-0852,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,7.5,7.0,Medium,Yes,561.0,4,2.5,07-02-2026,Low Risk
+INSP-0853,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,7.8,6.3,High,Yes,922.0,6,10.4,26-07-2026,High Risk
+INSP-0854,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,7.7,6.8,Medium,Yes,324.0,8,2.1,13-08-2026,Low Risk
+INSP-0855,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,6.8,6.5,Medium,Yes,715.0,7,3.3,27-04-2026,Low Risk
+INSP-0856,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,7.6,7.6,Medium,Yes,345.0,5,3.7,24-06-2026,High Risk
+INSP-0857,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,7.5,5.6,Medium,Yes,714.0,9,5.7,25-04-2026,Low Risk
+INSP-0858,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,8.2,8.9,Low,Yes,686.0,7,7.9,08-06-2026,Low Risk
+INSP-0859,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,6.0,7.7,Medium,Yes,979.0,8,2.4,12-02-2026,High Risk
+INSP-0860,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,8.5,5.8,Low,Yes,203.0,7,13.1,17-04-2026,High Risk
+INSP-0861,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,6.4,8.3,High,Yes,220.0,7,3.2,12-06-2026,High Risk
+INSP-0862,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,7.3,7.5,Medium,Yes,236.0,2,8.7,16-05-2026,Low Risk
+INSP-0863,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,7.7,6.2,Low,Yes,274.0,4,2.0,31-03-2026,Low Risk
+INSP-0864,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,6.0,7.9,High,No,840.0,15,10.7,18-06-2026,High Risk
+INSP-0865,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,7.0,6.6,High,Yes,853.0,6,9.1,09-03-2026,High Risk
+INSP-0866,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,6.0,6.3,Medium,Yes,616.0,6,10.4,14-08-2026,High Risk
+INSP-0867,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,7.9,6.3,Medium,Yes,479.0,12,14.7,14-07-2026,High Risk
+INSP-0868,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,7.6,9.7,Low,Yes,627.0,8,3.6,17-05-2026,High Risk
+INSP-0869,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,7.6,6.7,Low,Yes,450.0,8,9.3,19-02-2026,High Risk
+INSP-0870,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,5.1,5.3,High,Yes,343.0,7,3.4,17-05-2026,High Risk
+INSP-0871,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,5.8,6.5,Medium,Yes,498.0,9,3.4,22-04-2026,Low Risk
+INSP-0872,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,7.3,8.4,Medium,Yes,618.0,6,14.7,30-06-2026,High Risk
+INSP-0873,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,8.1,5.2,Low,Yes,341.0,2,5.3,22-06-2026,Low Risk
+INSP-0874,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,6.1,6.4,Medium,Yes,1069.0,3,2.3,26-06-2026,High Risk
+INSP-0875,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,8.2,7.5,Medium,Yes,967.0,7,4.3,22-09-2026,Low Risk
+INSP-0876,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,6.8,7.9,Medium,Yes,287.0,5,5.9,09-03-2026,High Risk
+INSP-0877,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,7.6,5.2,Medium,Yes,495.0,5,7.1,28-02-2026,Low Risk
+INSP-0878,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,6.3,6.5,Medium,Yes,686.0,2,4.6,09-03-2026,Low Risk
+INSP-0879,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,8.0,5.2,High,No,276.0,6,8.3,17-02-2026,High Risk
+INSP-0880,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,6.6,7.4,Medium,Yes,968.0,8,6.6,10-01-2026,High Risk
+INSP-0881,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,7.4,7.1,Low,Yes,269.0,8,11.2,26-04-2026,Low Risk
+INSP-0882,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,9.5,6.4,Low,Yes,188.0,2,6.1,24-03-2026,Low Risk
+INSP-0883,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,6.5,9.0,Medium,Yes,421.0,7,0.7,09-01-2026,Low Risk
+INSP-0884,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,6.6,6.2,Medium,Yes,592.0,9,5.2,13-05-2026,Low Risk
+INSP-0885,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,6.9,6.7,Medium,Yes,320.0,7,6.8,14-07-2026,High Risk
+INSP-0886,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,8.2,5.9,High,Yes,457.0,2,4.4,03-07-2026,Low Risk
+INSP-0887,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,8.2,4.1,High,Yes,346.0,7,10.1,19-09-2026,Low Risk
+INSP-0888,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,8.5,5.0,Low,Yes,323.0,7,18.5,01-02-2026,Low Risk
+INSP-0889,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,6.7,6.9,Medium,Yes,988.0,9,4.4,16-06-2026,Low Risk
+INSP-0890,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,6.6,9.0,Low,Yes,198.0,7,13.2,27-05-2026,High Risk
+INSP-0891,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,6.8,7.5,Medium,Yes,573.0,7,2.1,05-01-2026,Low Risk
+INSP-0892,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,5.2,6.8,Medium,Yes,637.0,5,6.0,21-06-2026,High Risk
+INSP-0893,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,6.6,6.7,Medium,Yes,437.0,9,8.8,13-08-2026,High Risk
+INSP-0894,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,7.5,6.8,Medium,Yes,435.0,9,10.3,05-09-2026,High Risk
+INSP-0895,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,3.1,6.9,Medium,Yes,493.0,12,5.0,03-09-2026,High Risk
+INSP-0896,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,7.1,7.0,Medium,Yes,738.0,5,7.5,11-02-2026,Low Risk
+INSP-0897,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,7.6,5.7,High,Yes,363.0,6,3.7,14-03-2026,High Risk
+INSP-0898,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,9.5,8.4,Medium,Yes,347.0,6,6.0,08-02-2026,Low Risk
+INSP-0899,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,7.0,7.3,Medium,Yes,830.0,4,7.9,04-09-2026,High Risk
+INSP-0900,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,6.9,7.3,High,Yes,423.0,9,5.1,30-03-2026,High Risk
+INSP-0901,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,9.5,5.4,Medium,Yes,193.0,1,9.0,13-01-2026,Low Risk
+INSP-0902,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,7.7,5.3,Low,Yes,721.0,4,9.8,29-06-2026,High Risk
+INSP-0903,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,8.2,4.9,Medium,Yes,315.0,5,5.6,19-04-2026,Low Risk
+INSP-0904,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,7.8,6.5,Low,No,237.0,7,9.9,08-04-2026,High Risk
+INSP-0905,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,9.5,4.2,Medium,Yes,196.0,5,11.6,17-05-2026,Low Risk
+INSP-0906,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,7.0,7.6,Medium,Yes,759.0,7,1.6,22-08-2026,High Risk
+INSP-0907,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,9.1,4.8,Low,Yes,614.0,6,10.2,15-01-2026,Low Risk
+INSP-0908,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,7.4,7.4,Medium,Yes,183.0,3,10.4,31-03-2026,High Risk
+INSP-0909,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,6.9,7.5,High,No,791.0,10,0.9,26-05-2026,High Risk
+INSP-0910,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,10.0,8.5,Low,Yes,285.0,4,2.9,25-07-2026,Low Risk
+INSP-0911,FAC-003,Shivaji Nagar Health Centre,Community Health Centre,Shivaji Nagar Health Centre,Ward 04,7.1,5.9,Medium,Yes,260.0,5,8.6,26-03-2026,High Risk
+INSP-0912,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,7.8,7.3,Medium,Yes,488.0,10,14.0,06-03-2026,High Risk
+INSP-0913,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,9.4,5.3,High,Yes,150.0,7,1.6,12-08-2026,Low Risk
+INSP-0914,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,6.6,8.2,Medium,Yes,349.0,6,3.3,10-05-2026,High Risk
+INSP-0915,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,9.1,6.5,Medium,Yes,329.0,5,8.1,20-05-2026,Low Risk
+INSP-0916,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,5.1,7.7,High,Yes,744.0,13,7.4,24-05-2026,High Risk
+INSP-0917,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,8.0,6.7,Medium,Yes,318.0,9,6.7,13-08-2026,Low Risk
+INSP-0918,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,7.3,5.1,Medium,Yes,258.0,8,7.0,25-01-2026,Low Risk
+INSP-0919,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,7.1,5.9,Medium,No,467.0,7,10.8,30-07-2026,High Risk
+INSP-0920,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,7.3,7.8,Medium,Yes,791.0,7,6.9,18-09-2026,High Risk
+INSP-0921,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,7.0,6.5,Low,Yes,703.0,5,3.2,16-03-2026,Low Risk
+INSP-0922,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,8.4,6.1,Low,Yes,363.0,2,9.0,08-09-2026,Low Risk
+INSP-0923,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,7.8,5.7,Medium,Yes,287.0,8,12.1,15-04-2026,High Risk
+INSP-0924,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,7.5,7.0,Medium,Yes,668.0,9,8.0,22-01-2026,Low Risk
+INSP-0925,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,8.2,7.1,Medium,Yes,245.0,8,8.5,26-04-2026,High Risk
+INSP-0926,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,7.9,6.5,High,Yes,284.0,6,4.2,06-04-2026,Low Risk
+INSP-0927,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,8.1,6.3,Medium,Yes,276.0,5,0.9,12-02-2026,Low Risk
+INSP-0928,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,7.3,7.4,Low,No,281.0,11,8.1,12-01-2026,High Risk
+INSP-0929,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,8.4,6.4,Low,Yes,376.0,1,2.7,16-01-2026,Low Risk
+INSP-0930,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,6.6,8.2,Low,Yes,487.0,9,5.2,18-01-2026,High Risk
+INSP-0931,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,6.1,5.0,Medium,Yes,490.0,10,4.1,29-05-2026,Low Risk
+INSP-0932,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,6.1,5.9,Medium,Yes,474.0,9,12.7,26-04-2026,High Risk
+INSP-0933,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,6.8,8.6,Medium,Yes,352.0,11,5.9,07-07-2026,Low Risk
+INSP-0934,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,9.7,8.2,Low,Yes,295.0,4,3.8,19-08-2026,Low Risk
+INSP-0935,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,5.6,7.7,Medium,Yes,626.0,10,8.2,14-06-2026,High Risk
+INSP-0936,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,9.4,5.9,Medium,Yes,223.0,4,1.6,21-03-2026,Low Risk
+INSP-0937,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,6.2,5.5,High,Yes,391.0,7,15.4,06-08-2026,High Risk
+INSP-0938,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,7.4,6.0,Medium,No,476.0,4,4.4,23-01-2026,Low Risk
+INSP-0939,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,7.5,6.8,Medium,Yes,550.0,7,2.5,03-05-2026,Low Risk
+INSP-0940,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,8.0,6.6,Low,Yes,474.0,5,3.6,18-06-2026,Low Risk
+INSP-0941,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,10.0,5.4,Low,No,198.0,4,3.6,24-06-2026,Low Risk
+INSP-0942,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,7.3,5.5,Medium,Yes,912.0,9,7.7,28-04-2026,High Risk
+INSP-0943,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,8.2,7.0,Low,No,543.0,8,4.3,01-03-2026,Low Risk
+INSP-0944,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,6.6,6.4,Medium,Yes,556.0,5,3.1,30-01-2026,Low Risk
+INSP-0945,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,5.4,6.3,Medium,Yes,843.0,6,2.8,23-05-2026,High Risk
+INSP-0946,FAC-013,MIDC Industrial Estate Gate,Public Restroom,MIDC Industrial Estate Gate,Ward 10,7.3,5.7,Medium,Yes,626.0,2,1.8,06-03-2026,Low Risk
+INSP-0947,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,8.2,7.7,Medium,Yes,200.0,4,10.4,10-03-2026,High Risk
+INSP-0948,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,6.6,6.7,High,No,427.0,6,9.5,09-08-2026,High Risk
+INSP-0949,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,7.3,5.5,Medium,Yes,683.0,5,2.1,24-03-2026,Low Risk
+INSP-0950,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,5.4,5.0,Medium,No,206.0,7,1.4,16-09-2026,Low Risk
+INSP-0951,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,6.7,6.5,Medium,Yes,614.0,7,7.0,06-02-2026,Low Risk
+INSP-0952,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,8.1,6.0,Medium,Yes,462.0,8,3.5,16-07-2026,Low Risk
+INSP-0953,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,7.1,6.2,High,Yes,468.0,6,3.7,19-06-2026,High Risk
+INSP-0954,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,7.0,5.3,High,Yes,478.0,6,7.0,05-02-2026,High Risk
+INSP-0955,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,5.5,6.5,Low,Yes,900.0,5,4.3,01-06-2026,High Risk
+INSP-0956,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,7.3,7.2,Medium,Yes,495.0,6,3.8,01-04-2026,High Risk
+INSP-0957,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,6.7,6.3,Low,Yes,403.0,4,3.5,03-06-2026,Low Risk
+INSP-0958,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,7.3,8.7,Medium,Yes,413.0,7,5.5,23-02-2026,High Risk
+INSP-0959,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,7.1,8.9,High,No,226.0,5,2.3,06-01-2026,High Risk
+INSP-0960,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,7.5,7.7,High,No,510.0,7,7.9,27-09-2026,High Risk
+INSP-0961,FAC-016,Manewada Community Centre,Community Centre,Manewada Community Centre,Ward 09,7.2,7.5,Medium,Yes,235.0,7,5.2,30-07-2026,High Risk
+INSP-0962,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,7.9,6.4,Medium,Yes,853.0,5,8.0,23-09-2026,Low Risk
+INSP-0963,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,6.0,5.1,Low,Yes,365.0,7,0.5,09-03-2026,Low Risk
+INSP-0964,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,7.8,7.8,Medium,Yes,615.0,5,3.2,09-05-2026,Low Risk
+INSP-0965,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,7.6,6.6,Medium,Yes,504.0,3,2.1,21-09-2026,Low Risk
+INSP-0966,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,8.4,5.9,Medium,Yes,992.0,6,8.3,11-07-2026,Low Risk
+INSP-0967,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,7.0,10.0,Medium,No,910.0,17,14.2,09-09-2026,High Risk
+INSP-0968,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,7.3,9.1,High,Yes,592.0,8,8.4,15-01-2026,High Risk
+INSP-0969,FAC-004,Gandhi Market,Municipal Market Block A,Gandhi Market,Ward 07,5.9,7.0,High,Yes,551.0,8,2.0,06-06-2026,High Risk
+INSP-0970,FAC-018,Zingabai Takli Municipal School,School Sanitation Block,Zingabai Takli Municipal School,Ward 03,8.0,6.6,Medium,Yes,180.0,10,5.3,21-06-2026,Low Risk
+INSP-0971,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,7.3,6.1,Low,Yes,154.0,5,15.0,12-08-2026,Low Risk
+INSP-0972,FAC-014,Itwari Wholesale Market,Market Sanitation Block,Itwari Wholesale Market,Ward 06,7.2,7.3,Medium,Yes,562.0,8,4.4,05-09-2026,Low Risk
+INSP-0973,FAC-008,Rajarampeth Community Hall,Community Hall,Rajarampeth Community Hall,Ward 05,9.3,7.6,Low,No,215.0,7,5.2,29-05-2026,Low Risk
+INSP-0974,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,6.7,7.0,Medium,Yes,416.0,5,1.5,23-05-2026,Low Risk
+INSP-0975,FAC-001,Central Bus Terminal,Public Restroom,Central Bus Terminal,Ward 01,6.9,5.4,Medium,Yes,612.0,5,1.8,27-05-2026,Low Risk
+INSP-0976,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,5.0,7.0,Medium,Yes,711.0,5,7.3,02-09-2026,High Risk
+INSP-0977,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,4.8,6.7,Medium,Yes,491.0,3,5.0,08-03-2026,High Risk
+INSP-0978,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,4.9,7.0,Medium,Yes,343.0,4,2.6,09-07-2026,High Risk
+INSP-0979,FAC-012,Dharampeth Shopping Lane,Public Toilet,Dharampeth Shopping Lane,Ward 05,5.0,6.3,Medium,Yes,511.0,7,4.9,03-02-2026,High Risk
+INSP-0980,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,7.9,8.7,Medium,Yes,290.0,5,0.5,18-07-2026,Low Risk
+INSP-0981,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,5.3,6.3,High,No,369.0,8,1.6,26-04-2026,High Risk
+INSP-0982,FAC-010,Mor Bhavan Bus Depot,Bus Depot Washroom,Mor Bhavan Bus Depot,Ward 01,5.6,9.3,High,Yes,710.0,8,6.1,26-08-2026,High Risk
+INSP-0983,FAC-020,Pardi Transport Stand,Public Restroom,Pardi Transport Stand,Ward 07,6.6,7.0,Medium,Yes,444.0,5,3.6,14-04-2026,High Risk
+INSP-0984,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,6.0,8.4,Medium,Yes,326.0,12,7.9,25-07-2026,High Risk
+INSP-0985,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,6.9,5.7,Medium,Yes,806.0,12,12.7,04-01-2026,High Risk
+INSP-0986,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,6.4,8.3,High,Yes,521.0,12,6.0,10-05-2026,High Risk
+INSP-0987,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,6.5,6.0,High,Yes,890.0,2,5.1,22-04-2026,High Risk
+INSP-0988,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,9.0,5.3,High,Yes,164.0,6,7.1,14-05-2026,Low Risk
+INSP-0989,FAC-007,Cotton Market Parking,Public Toilet,Cotton Market Parking,Ward 06,6.6,8.2,Medium,Yes,693.0,9,3.6,05-04-2026,High Risk
+INSP-0990,FAC-015,Mihan Transit Hub,Public Toilet,Mihan Transit Hub,Ward 10,7.4,9.0,High,Yes,398.0,12,3.3,22-05-2026,High Risk
+INSP-0991,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,8.1,8.2,Medium,No,384.0,4,1.3,05-09-2026,Low Risk
+INSP-0992,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,7.5,7.6,Medium,No,269.0,4,6.1,01-06-2026,High Risk
+INSP-0993,FAC-002,Railway Station East Entrance,Public Toilet,Railway Station East Entrance,Ward 02,4.8,7.7,Medium,Yes,1000.0,7,4.2,26-08-2026,High Risk
+INSP-0994,FAC-019,Sadar Commercial Complex,Public Toilet,Sadar Commercial Complex,Ward 02,5.9,7.8,Low,Yes,414.0,5,0.6,20-08-2026,Low Risk
+INSP-0995,FAC-009,Futala Lake Promenade,Public Restroom,Futala Lake Promenade,Ward 08,5.3,5.9,High,Yes,525.0,8,5.3,28-05-2026,High Risk
+INSP-0996,FAC-017,Medical College Visitor Block,Public Restroom,Medical College Visitor Block,Ward 04,8.1,8.6,High,Yes,574.0,6,5.0,28-03-2026,High Risk
+INSP-0997,FAC-006,Mahatma Phule Municipal School,School Sanitation Block,Mahatma Phule Municipal School,Ward 03,7.8,7.5,Medium,Yes,409.0,5,2.8,24-03-2026,Low Risk
+INSP-0998,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,8.1,7.0,Low,No,296.0,10,5.4,02-06-2026,Low Risk
+INSP-0999,FAC-011,Civic Centre Building,Municipal Office,Civic Centre Building,Ward 02,7.9,7.7,High,Yes,179.0,5,4.1,22-03-2026,Low Risk
+INSP-1000,FAC-005,Ambazari Garden,Public Garden Restroom,Ambazari Garden,Ward 09,6.8,7.3,Medium,Yes,340.0,100,18.7,10-09-2026,High Risk
